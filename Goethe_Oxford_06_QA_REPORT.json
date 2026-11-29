@@ -1,18 +1,18 @@
 {
-  "zid": "20261129183609",
-  "parent_working_release": "20261114004024",
+  "zid": "20261129194700",
+  "parent_working_release": "20261129183609",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STAGE1_SEMANTIC_GRAMMAR_ORTHOGRAPHY_FIXES",
-  "stage": "REMEDIATION_STAGE_1_COMPLETE_STAGE_2_5_OPEN",
+  "kind": "STAGE2_DEDUPLICATION_WITH_FULL_TRACE",
+  "stage": "REMEDIATION_STAGE_2_COMPLETE_STAGE_3_5_OPEN",
   "study_rows_before": 9277,
-  "study_rows_after": 9277,
+  "study_rows_after": 9130,
   "added_editorially_reviewed_study_rows": 0,
   "rejected_candidate_pairs_nonlist": 0,
   "shared_source_refs_linked_without_duplicate": 0,
   "historical_source_ids_preserved": 8349,
   "source_trace_rows_after": 9365,
   "status_counts": {
-    "AI_OK": 9266,
+    "AI_OK": 9119,
     "WIKTIONARY_VERIFIED": 8,
     "REVIEW": 3
   },
@@ -144,7 +144,8 @@
     "[20261113191516] Coarse lemma/POS mismatches: Goethe 147, Oxford 43 (total 190); still not full source-sense audit. The earlier statuses AI_OK are not upgraded to verified via this technical scan.",
     "[20261113211232] Only offline learning VIEW redesigned; no lexical or verification edits, full semantic QA remains open.",
     "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA.",
-    "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive."
+    "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive.",
+    "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open."
   ],
   "checks": {
     "five_study_cols": true,
@@ -165,7 +166,9 @@
     "all_previous_trace_rows_unchanged": false,
     "all_previous_status_rows_unchanged": false,
     "source_html_byte_identical_to_previous": true,
-    "ranks_continuous_1_to_9277": true
+    "ranks_continuous_1_to_N": true,
+    "ipa_arrays_aligned_with_study_rows": true,
+    "no_dangling_alias_of_in_trace": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -202,5 +205,17 @@
     "Семантика / спорный эквивалент": 1,
     "Орфография (Rechtschreibung)": 1,
     "Терминология / спорный эквивалент": 1
+  },
+  "stage2_merged_duplicates": 147,
+  "stage2_merge_breakdown": {
+    "exact_dup": 97,
+    "wrapped_vs_bare": 42,
+    "norm_dup": 8
+  },
+  "stage2_chained_alias_updates": 1,
+  "trace_disposition_counts": {
+    "IN_LEARNING_EXPORT": 9130,
+    "MERGED_PUBLIC_DUPLICATE": 229,
+    "PRESERVED_ARCHIVE_ONLY": 6
   }
 }
