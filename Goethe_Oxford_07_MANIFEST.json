@@ -1,9 +1,9 @@
 {
-  "zid": "20261129210500",
-  "release_type": "REVIEW_CLOSED_AND_ERGONOMIC_UI_RELEASE",
-  "parent_release": "20261129204100",
-  "change_summary": "Закрыты все 3 оставшиеся записи REVIEW → AI_OK (REVIEW = 0); выполнен эргономический редизайн 03_VIEW.html: компактная посадка на 14\" ноутбуке при 100% масштабе, фиксированная непрыгающая карточка и кнопки на одном уровне, изящная лёгкая типографика, тёмный матовый заголовок таблицы и вертикальные рельсы кнопок в списке.",
-  "current_stage": "REMEDIATION_COMPLETE_REVIEW_ZERO",
+  "zid": "20261129211400",
+  "release_type": "BILINGUAL_UI_AND_REPO_DOCS_RELEASE",
+  "parent_release": "20261129210500",
+  "change_summary": "Добавлены README.md (EN, со ссылкой на README.ru.md) и README.ru.md (RU) со ссылками на исходные репозитории Goethe 5000 и Oxford 3000–5000; в 03_VIEW.html добавлен двуязычный переключатель интерфейса EN / RU.",
+  "current_stage": "REMEDIATION_COMPLETE_REVIEW_ZERO_BILINGUAL_UI",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -80,59 +80,66 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261129210500_Goethe_Oxford_01_INTENT.md",
-      "role": "normative_intent",
-      "bytes": 111210,
-      "sha256": "e7b0f33a50d9dc332f397f8b05b38d11c670cfb847f2130e4f623b3557c84782"
+      "path": "README.md",
+      "role": "repo_readme_en",
+      "bytes": 8277,
+      "sha256": "b51405b1a5ea423073e0ba3dfef40412345accefffd1596cb338895dc8046f11"
     },
     {
       "order": 2,
-      "path": "20261129210500_Goethe_Oxford_02_STUDY.tsv",
+      "path": "README.ru.md",
+      "role": "repo_readme_ru",
+      "bytes": 13189,
+      "sha256": "8de5abc0039ec1236db45076f28788abaec5f4c8c45df7dead23d79647a2fac9"
+    },
+    {
+      "order": 3,
+      "path": "20261129211400_Goethe_Oxford_01_INTENT.md",
+      "role": "normative_intent",
+      "bytes": 112840,
+      "sha256": "a64136582f2c2589a11ac3a08964aedbf9924d02758dee1200643c49f048d8c0"
+    },
+    {
+      "order": 4,
+      "path": "20261129211400_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
       "bytes": 769785,
       "sha256": "863856df0eff81ddbae47e4e5597cea8c805f0e7901d08314fefd7d07da170f0"
     },
     {
-      "order": 3,
-      "path": "20261129210500_Goethe_Oxford_03_VIEW.html",
+      "order": 5,
+      "path": "20261129211400_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
-      "bytes": 1509864,
-      "sha256": "a6c43073c4b1f22803fdf56be5e65123db973b6110461fa63b8189b6c2777f58"
+      "bytes": 1519982,
+      "sha256": "0a9f7e9b098a70d69bdc3defc166a633a1530d9c8313c5b91c106eb3e09dcb5b"
     },
     {
-      "order": 4,
-      "path": "20261129210500_Goethe_Oxford_04_STATUS.tsv",
+      "order": 6,
+      "path": "20261129211400_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
       "bytes": 218242,
       "sha256": "5ece3c719dd792d739aa3f222e205048f136a40cd3eb7b77836a5ae718763906"
     },
     {
-      "order": 5,
-      "path": "20261129210500_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "order": 7,
+      "path": "20261129211400_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
       "bytes": 4236953,
       "sha256": "f1574046654f2209a77c9db2e81cca3a83885dfdca338675002a743e6823c5ce"
     },
     {
-      "order": 6,
-      "path": "20261129210500_Goethe_Oxford_06_QA_REPORT.json",
+      "order": 8,
+      "path": "20261129211400_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 20066,
-      "sha256": "a30379a51056f20b171a8af1f8d458dc69b0e1faa758d0b827dffb2bf794df9d"
+      "bytes": 20351,
+      "sha256": "b9e71be7b0a441a6d002dcccd22d9f39bd00c90e02c80f0ff59b2e7253d221d4"
     },
     {
-      "order": 7,
-      "path": "20261129210500_Goethe_Oxford_07_MANIFEST.json",
+      "order": 9,
+      "path": "20261129211400_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
-    },
-    {
-      "order": 8,
-      "path": "20261129210500_Goethe_Oxford_REVIEW_RESOLUTIONS_3.tsv",
-      "role": "review_resolutions_log",
-      "bytes": 1800,
-      "sha256": "4e48bc8ff6e9d3bd0c51d93b2ff092322fd3e3601b01446202b5495f79c5dbdf"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -162,6 +169,7 @@
     "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session.",
     "20261129203300: Stage 4 POS/format/UK-spelling normalization completed (317 field updates, 1 merged duplicate -> 9129 rows); Stage 5 (HTML IPA & speak()) open.",
     "20261129204100: Stage 5 completed (HTML speak() sanitization + 141 IPA fixes). All 5 remediation stages complete; audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
-    "20261129210500: All 3 REVIEW rows closed (AI_OK=9121, WIKTIONARY_VERIFIED=8, REVIEW=0) and 03_VIEW.html redesigned for 14-inch screens & dark mode."
+    "20261129210500: All 3 REVIEW rows closed (AI_OK=9121, WIKTIONARY_VERIFIED=8, REVIEW=0) and 03_VIEW.html redesigned for 14-inch screens & dark mode.",
+    "20261129211400: Added README.md, README.ru.md, and EN/RU interface toggle in 03_VIEW.html; lexical data unchanged (9,129 rows, REVIEW=0)."
   ]
 }
