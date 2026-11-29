@@ -1,9 +1,9 @@
 {
-  "zid": "20261129202700",
-  "release_type": "STAGE3_FREQUENCY_RERANK_AND_TOP1000_REGISTER_ALIGNMENT",
-  "parent_release": "20261129194700",
-  "change_summary": "Этап 3: все 961 строка этапа В интегрированы в частотный порядок по исходным рангам Goethe/Oxford (в топ-1000 вошло 82 базовых слов, 9 омонимов защищены, 9 базовых синонимов скорректированы); 26 книжных/узких записей понижены из топ-1000. 02_STUDY, 04_STATUS, 05_SOURCE_TRACE и 03_VIEW.html (DATA, IPA_DE, IPA_EN) синхронизированы.",
-  "current_stage": "REMEDIATION_STAGE_3_COMPLETE_STAGE_4_5_OPEN",
+  "zid": "20261129203300",
+  "release_type": "STAGE4_POS_FORMAT_AND_UK_SPELLING_NORMALIZATION",
+  "parent_release": "20261129202700",
+  "change_summary": "Этап 4: 112 меток POS приведены к 22 каноническим (275 строк); убраны все 23 кириллические вставки в de и 9 флективных обрывов с дефисом; унифицирована британская орфография en (behaviour, practise, cosy; program vs programme; слит 1 дубль behaviour → 9129 строк).",
+  "current_stage": "REMEDIATION_STAGE_4_COMPLETE_STAGE_5_OPEN",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -49,7 +49,7 @@
     "https://github.com/voothi/20260715190122-oxford-3000-5000"
   ],
   "record_counts": {
-    "study_rows": 9130,
+    "study_rows": 9129,
     "trace_rows": 9365,
     "historical_source_ids": 8349,
     "new_source_ids": 1016,
@@ -63,7 +63,7 @@
       "OXFORD": 43
     },
     "statuses": {
-      "AI_OK": 9119,
+      "AI_OK": 9118,
       "WIKTIONARY_VERIFIED": 8,
       "REVIEW": 3
     },
@@ -80,59 +80,59 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261129202700_Goethe_Oxford_01_INTENT.md",
+      "path": "20261129203300_Goethe_Oxford_01_INTENT.md",
       "role": "normative_intent",
-      "bytes": 100648,
-      "sha256": "aa534cc7ea3fbede9dd65bd0a92a58613342630fac5d24836dce5aa7db833b7d"
+      "bytes": 103867,
+      "sha256": "99a85b390f2afd0ac25a5bb55299a813e3530ed063c75217b9fc8fd8bb688511"
     },
     {
       "order": 2,
-      "path": "20261129202700_Goethe_Oxford_02_STUDY.tsv",
+      "path": "20261129203300_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
-      "bytes": 772374,
-      "sha256": "f0ec2cbaac549a6c9f0bbc30330ef3a0a28513372f018fef43e27979db76d694"
+      "bytes": 769786,
+      "sha256": "ab8d7d92c5b519762e4653cf53dadd693ff2b04d171f1c50aab2890416d38490"
     },
     {
       "order": 3,
-      "path": "20261129202700_Goethe_Oxford_03_VIEW.html",
+      "path": "20261129203300_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
-      "bytes": 1511668,
-      "sha256": "937e0af3ac2861e27b41a4e3fffa9465be49be1b99af2a0b0efbb478e359595b"
+      "bytes": 1508924,
+      "sha256": "f7dcf4f17e5b2cea28ee85c5a523f94262bb56267a5586c4c67dbfcc43132950"
     },
     {
       "order": 4,
-      "path": "20261129202700_Goethe_Oxford_04_STATUS.tsv",
+      "path": "20261129203300_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
-      "bytes": 218237,
-      "sha256": "b837851418720ee07ff0ce9facfa7501e86743dd9cc88374bc5d981315fc2c23"
+      "bytes": 218134,
+      "sha256": "2d3c5852a237fee2a01930be51ffd248570f6351dddc782ccdbc699b6861798c"
     },
     {
       "order": 5,
-      "path": "20261129202700_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "path": "20261129203300_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
-      "bytes": 4237164,
-      "sha256": "d88e348630a2be2fd833519219bce1668a49ad841ad5be1a6173494b3356af16"
+      "bytes": 4236695,
+      "sha256": "381c39bcc3bca3a56bc627787bce9242cecab5bc084ae7776ae0227ffbcd626f"
     },
     {
       "order": 6,
-      "path": "20261129202700_Goethe_Oxford_06_QA_REPORT.json",
+      "path": "20261129203300_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 16909,
-      "sha256": "96af23b92efa423efc9234862b6dc730f8635264f704fc49f260829bb069b529"
+      "bytes": 18243,
+      "sha256": "1f1ac76188181d24a3b196870d856124a7bcd377e611bdfb228b0f6c15561372"
     },
     {
       "order": 7,
-      "path": "20261129202700_Goethe_Oxford_07_MANIFEST.json",
+      "path": "20261129203300_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
     },
     {
       "order": 8,
-      "path": "20261129202700_Goethe_Oxford_STAGE3_RERANK_LOG.tsv",
-      "role": "stage3_rerank_log",
-      "bytes": 281270,
-      "sha256": "ee772dd02700094e949d6382548313b6e385d7b32bc5e37b0738907ae5eccdf3"
+      "path": "20261129203300_Goethe_Oxford_STAGE4_CHANGES.tsv",
+      "role": "stage4_changelog",
+      "bytes": 58405,
+      "sha256": "ac610d573f887d354fce1050264ad422eb822bd265a59b5855e8a79c27bfe377"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -159,6 +159,7 @@
     "20261114004024: IPA is machine-generated approximated pronunciation (eSpeak), not checked against Wiktionary. Semantic audit unchanged.",
     "20261129183609: Stage 1 fixes applied (44 rows); audit/ and sources/ snapshots from 20261114004024 not included because they were not attached to this run.",
     "20261129194700: Stage 2 deduplication merged 147 rows (9,277 -> 9130); audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
-    "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session."
+    "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session.",
+    "20261129203300: Stage 4 POS/format/UK-spelling normalization completed (317 field updates, 1 merged duplicate -> 9129 rows); Stage 5 (HTML IPA & speak()) open."
   ]
 }

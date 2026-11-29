@@ -1,18 +1,18 @@
 {
-  "zid": "20261129202700",
-  "parent_working_release": "20261129194700",
+  "zid": "20261129203300",
+  "parent_working_release": "20261129202700",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STAGE3_FREQUENCY_RERANK_AND_TOP1000_REGISTER_ALIGNMENT",
-  "stage": "REMEDIATION_STAGE_3_COMPLETE_STAGE_4_5_OPEN",
+  "kind": "STAGE4_POS_FORMAT_AND_UK_SPELLING_NORMALIZATION",
+  "stage": "REMEDIATION_STAGE_4_COMPLETE_STAGE_5_OPEN",
   "study_rows_before": 9130,
-  "study_rows_after": 9130,
+  "study_rows_after": 9129,
   "added_editorially_reviewed_study_rows": 0,
   "rejected_candidate_pairs_nonlist": 0,
   "shared_source_refs_linked_without_duplicate": 0,
   "historical_source_ids_preserved": 8349,
   "source_trace_rows_after": 9365,
   "status_counts": {
-    "AI_OK": 9119,
+    "AI_OK": 9118,
     "WIKTIONARY_VERIFIED": 8,
     "REVIEW": 3
   },
@@ -146,7 +146,8 @@
     "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA.",
     "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive.",
     "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
-    "[20261129202700] Stage 3 integrated all 961 Stage C rows into frequency order (with 9 homonym guards and 9 core boosts) and demoted 26 register-skewed entries from Top 1000. Row count (9,130) and texts unchanged; Stages 4-5 (POS/format cleanup, HTML IPA & speak() sanitization) remain open."
+    "[20261129202700] Stage 3 integrated all 961 Stage C rows into frequency order (with 9 homonym guards and 9 core boosts) and demoted 26 register-skewed entries from Top 1000. Row count (9,130) and texts unchanged; Stages 4-5 (POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
+    "[20261129203300] Stage 4 normalized 112 POS labels to 22 canonical labels (275 rows), removed all 23 Cyrillic parentheticals in DE, cleaned 9 inflectional trailing-hyphen stems, and unified UK Oxford spelling in EN (merging 1 resulting behavior/behaviour duplicate; 9,130 -> 9129 rows). Stage 5 (HTML speak() sanitization & IPA cleanup) remains open."
   ],
   "checks": {
     "five_study_cols": true,
@@ -172,7 +173,10 @@
     "no_dangling_alias_of_in_trace": true,
     "register_order_benchmarks_passed": true,
     "trace_export_rank_synced_with_study": true,
-    "ipa_arrays_reordered_with_study_rows": true
+    "ipa_arrays_reordered_with_study_rows": true,
+    "zero_cyrillic_in_de": true,
+    "zero_cyrillic_in_en": true,
+    "pos_canonical_set_le_22": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -218,8 +222,8 @@
   },
   "stage2_chained_alias_updates": 1,
   "trace_disposition_counts": {
-    "IN_LEARNING_EXPORT": 9130,
-    "MERGED_PUBLIC_DUPLICATE": 229,
+    "IN_LEARNING_EXPORT": 9129,
+    "MERGED_PUBLIC_DUPLICATE": 230,
     "PRESERVED_ARCHIVE_ONLY": 6
   },
   "stage3_repositioned_rows_logged": 987,
@@ -232,5 +236,41 @@
   "stage3_stagec_in_top1000": 82,
   "stage3_stagec_in_top3000": 273,
   "stage3_stagec_remaining_after_8169": 131,
-  "stage3_register_benchmarks_passed": true
+  "stage3_register_benchmarks_passed": true,
+  "stage4_unique_pos_before": 112,
+  "stage4_unique_pos_after": 22,
+  "stage4_pos_distribution": {
+    "noun": 4405,
+    "verb": 1984,
+    "adjective": 1483,
+    "adverb": 530,
+    "verb phrase": 170,
+    "proper noun": 103,
+    "preposition": 81,
+    "pronoun": 61,
+    "reflexive verb": 54,
+    "conjunction": 47,
+    "determiner": 42,
+    "numeral": 39,
+    "interjection": 34,
+    "adverbial phrase": 28,
+    "prepositional phrase": 17,
+    "modal verb": 13,
+    "adjective phrase": 11,
+    "noun phrase": 10,
+    "particle": 10,
+    "phrase": 4,
+    "article": 2,
+    "prefix": 1
+  },
+  "stage4_changes_by_category": {
+    "POS_NORMALIZATION": 275,
+    "CYRILLIC_IN_DE": 26,
+    "TRAILING_HYPHEN_DE": 9,
+    "UK_SPELLING_EN": 6,
+    "UK_SPELLING_MERGE": 1
+  },
+  "stage4_cyrillic_in_de_after": 0,
+  "stage4_cyrillic_in_en_after": 0,
+  "stage4_remaining_de_prefix_hyphens": 10
 }

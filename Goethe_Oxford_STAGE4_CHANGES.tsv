@@ -1,0 +1,318 @@
+source_id	old_rank	category	field	old_value	new_value	reason
+S01485	4	CYRILLIC_IN_DE	de	der (относит. мест., Nom. Sg. m.)	der	Убрана кириллическая грамматическая помета из поля de (контекст указан в ru).
+S00094	268	CYRILLIC_IN_DE	de	nächst- (напр. nächste)	nächste	Убрана кириллическая помета и обрыв «nächst-»; дана чистая форма «nächste».
+S07099	307	CYRILLIC_IN_DE	ru	материальные блага, товары	материальные блага, товары (мн. ч.)	Помета числа перенесена из de в ru; поле de очищено от кириллицы.
+S07099	307	CYRILLIC_IN_DE	de	die Güter (мн. ч. от das Gut)	die Güter	Помета числа перенесена из de в ru; поле de очищено от кириллицы.
+S02094	422	CYRILLIC_IN_DE	de	derselbe (местоимение, самостоятельно)	derselbe	Убрана кириллическая помета из de (уже отражена в ru).
+S00207-v135-01	518	CYRILLIC_IN_DE	de	besonder- (напр. besondere)	besondere	Убрана кириллическая помета и обрыв «besonder-»; дана чистая форма «besondere».
+S02225-v135-01	555	CYRILLIC_IN_DE	de	recht- (напр. rechte Hand)	rechte	Убрана кириллическая помета и обрыв «recht-»; дана чистая форма «rechte».
+C-OXFORD_3000-00126	1237	CYRILLIC_IN_DE	de	gerade (только что)	gerade	Убрана дублирующая кириллическая помета «(только что)» из de.
+S00492-v137-01	1365	CYRILLIC_IN_DE	de	ober- (напр. obere)	obere	Убрана кириллическая помета и обрыв «ober-»; дана чистая форма «obere».
+S03052-v137-01	1512	CYRILLIC_IN_DE	de	unter- (напр. untere)	untere	Убрана кириллическая помета и обрыв «unter-»; дана чистая форма «untere».
+S00620	1732	CYRILLIC_IN_DE	de	die Waffen (мн. ч. от die Waffe)	die Waffen	Убрана кириллическая помета из de (собирательное значение указано в ru).
+S00783	2272	CYRILLIC_IN_DE	de	das Instrument (музыкальное)	das Instrument	Убрана дублирующая кириллическая помета «(музыкальное)» из de.
+S02499	2488	CYRILLIC_IN_DE	de	hinter- (напр. hintere)	hintere	Убрана кириллическая помета и обрыв «hinter-»; дана чистая форма «hintere».
+S06846	3088	CYRILLIC_IN_DE	de	äußer- (напр. äußere, äußerer)	äußere	Убрана кириллическая помета и обрыв «äußer-»; дана чистая форма «äußere».
+S07314-v135-01	4052	CYRILLIC_IN_DE	de	davon (партитивное значение)	davon	Убрана кириллическая помета из de (значение указано в ru).
+S06637	5005	CYRILLIC_IN_DE	de	meiner (самост. притяжательное мест., Nom. Sg. m.)	meiner	Убрана кириллическая помета из de (самостоятельное употребление указано в ru).
+S04353	6663	CYRILLIC_IN_DE	ru	Рождество (праздник)	Рождество (праздник, обычно без артикля)	Помета об отсутствии артикля перенесена из de в ru.
+S04353	6663	CYRILLIC_IN_DE	de	Weihnachten (обычно без артикля)	Weihnachten	Помета об отсутствии артикля перенесена из de в ru.
+S04427	6723	CYRILLIC_IN_DE	de	die Linke (политическое направление)	die Linke	Убрана кириллическая помета из de (политическое значение указано в ru).
+S04755	7059	CYRILLIC_IN_DE	ru	морской, относящийся к морю	морской, относящийся к морю (в сложных словах также Meeres-)	Кириллическое пояснение перенесено из de в ru.
+S04755	7059	CYRILLIC_IN_DE	de	marin (в сложных словах также Meeres-)	marin	Кириллическое пояснение перенесено из de в ru.
+S09157	7234	CYRILLIC_IN_DE	de	kahl (о ландшафте)	kahl	Убрана дублирующая кириллическая помета «(о ландшафте)» из de.
+C-OXFORD_2000-01142	7486	CYRILLIC_IN_DE	de	überhaupt (при отрицании)	überhaupt	Убрана дублирующая кириллическая помета «(при отрицании)» из de.
+C-GOETHE-04400-AUDIO	7973	CYRILLIC_IN_DE	de	die Box (аудиотехника)	die Box	Убрана кириллическая помета «(аудиотехника)» из de.
+C-GOETHE-04400-STALL	7974	CYRILLIC_IN_DE	de	die Box (в конюшне)	die Box	Убрана кириллическая помета «(в конюшне)» из de.
+C-GOETHE-04838	8806	CYRILLIC_IN_DE	de	ergehen (о решении)	ergehen	Убрана кириллическая помета «(о решении)» из de.
+S01546-v135-01	40	TRAILING_HYPHEN_DE	de	sein-	sein	Убран технический дефис основы «sein-» → словарная форма «sein».
+S01522-v135-01	46	TRAILING_HYPHEN_DE	de	ihr-	ihr	Убран технический дефис основы «ihr-» → словарная форма «ihr».
+S00026-v135-01	76	TRAILING_HYPHEN_DE	de	ander-	anderer	Убран технический дефис основы «ander-» → словарная форма «anderer».
+S01561-v135-01	112	TRAILING_HYPHEN_DE	de	erste-	erste	Убран технический дефис основы «erste-» → словарная форма «erste».
+S07356-v135-01	482	TRAILING_HYPHEN_DE	de	gesamt-	gesamt	Убран технический дефис основы «gesamt-» → словарная форма «gesamt».
+S02304-v135-01	650	TRAILING_HYPHEN_DE	de	link-	linke	Убран технический дефис основы «link-» → словарная форма «linke».
+S07417-v136-01	734	TRAILING_HYPHEN_DE	de	mittler-	mittlere	Убран технический дефис основы «mittler-» → словарная форма «mittlere».
+S00334-v136-01	875	TRAILING_HYPHEN_DE	de	euer-	euer	Убран технический дефис основы «euer-» → словарная форма «euer».
+S01876-v135-01	4204	TRAILING_HYPHEN_DE	de	dritte-	dritte	Убран технический дефис основы «dritte-» → словарная форма «dritte».
+S02066-v136-01	1092	UK_SPELLING_EN	ru	поведение как тип действий	поведение, образ действий	Унификация по британскому стандарту Oxford: behavior → behaviour (с последующим слиянием дубля C-OXFORD_3000-01569).
+S02066-v136-01	1092	UK_SPELLING_EN	en	behavior	behaviour	Унификация по британскому стандарту Oxford: behavior → behaviour (с последующим слиянием дубля C-OXFORD_3000-01569).
+S06830-v137-01	1505	UK_SPELLING_EN	en	practice	practise	Унификация британского написания глагола: practice → practise (в соответствии с UK IPA и #1705).
+S05281	4632	UK_SPELLING_EN	en	cozy	cosy	Унификация по британскому стандарту Oxford: cozy → cosy.
+S00317	822	UK_SPELLING_EN	ru	программа	программа (компьютерная)	Разведены значения британских орфографических вариантов: program (компьютерная) vs programme (мероприятие, телепередача, план).
+C-OXFORD_3000-01774	3174	UK_SPELLING_EN	ru	программа	программа (мероприятия, телепередача, план)	Уточнён русский якорь для британского «programme» в отличие от компьютерного «program» (#822).
+C-OXFORD_3000-01569	2794	UK_SPELLING_MERGE	disposition	IN_LEARNING_EXPORT	MERGED_PUBLIC_DUPLICATE -> S02066-v136-01	После унификации behavior → behaviour стал полным дублем S02066-v136-01.
+S06516-v135-01	9	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S00009	18	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S00010	21	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S00012	24	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01499-v135-01	25	POS_NORMALIZATION	part_of_speech	comparison	conjunction	Приведение POS к каноническому стандарту (comparison → conjunction).
+S01499-v135-02	26	POS_NORMALIZATION	part_of_speech	comparison	conjunction	Приведение POS к каноническому стандарту (comparison → conjunction).
+S00013	27	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01504	34	POS_NORMALIZATION	part_of_speech	determiner/pronoun	determiner	Приведение POS к каноническому стандарту (determiner/pronoun → determiner).
+S00015	35	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01492-v135-01	39	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S00018	45	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S00019	50	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01525	53	POS_NORMALIZATION	part_of_speech	indefinite pronoun	pronoun	Приведение POS к каноническому стандарту (indefinite pronoun → pronoun).
+S01517	54	POS_NORMALIZATION	part_of_speech	possessive determiner	determiner	Приведение POS к каноническому стандарту (possessive determiner → determiner).
+S01526-v135-01	55	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00022	68	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S00025	71	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01534	72	POS_NORMALIZATION	part_of_speech	determiner/pronoun	determiner	Приведение POS к каноническому стандарту (determiner/pronoun → determiner).
+S06730	78	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S00028	80	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S01560-v135-01	82	POS_NORMALIZATION	part_of_speech	discourse adverb	adverb	Приведение POS к каноническому стандарту (discourse adverb → adverb).
+S01560-v135-02	83	POS_NORMALIZATION	part_of_speech	discourse marker	interjection	Приведение POS к каноническому стандарту (discourse marker → interjection).
+S07241	86	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S00030-v135-01	87	POS_NORMALIZATION	part_of_speech	adverbial construction	adverbial phrase	Приведение POS к каноническому стандарту (adverbial construction → adverbial phrase).
+S00033-v135-01	94	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00033-v135-02	95	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S01513-v135-01	96	POS_NORMALIZATION	part_of_speech	interrogative pronoun	pronoun	Приведение POS к каноническому стандарту (interrogative pronoun → pronoun).
+C-GOETHE-00056	99	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00036	107	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S01561-v135-01	112	POS_NORMALIZATION	part_of_speech	ordinal	numeral	Приведение POS к каноническому стандарту (ordinal → numeral).
+S00040	120	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01586-v135-01	125	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S01698-v135-01	133	POS_NORMALIZATION	part_of_speech	relative pronoun	pronoun	Приведение POS к каноническому стандарту (relative pronoun → pronoun).
+S01648	134	POS_NORMALIZATION	part_of_speech	predicative phrase	adjective phrase	Приведение POS к каноническому стандарту (predicative phrase → adjective phrase).
+S00046	139	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01549	142	POS_NORMALIZATION	part_of_speech	determiner/pronoun	determiner	Приведение POS к каноническому стандарту (determiner/pronoun → determiner).
+S01600-v135-01	149	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00054	163	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S01611	173	POS_NORMALIZATION	part_of_speech	adjective/determiner	adjective	Приведение POS к каноническому стандарту (adjective/determiner → adjective).
+S00076-v135-01	174	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00062	188	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S00065	199	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S01539-v135-01	202	POS_NORMALIZATION	part_of_speech	prepositional construction	prepositional phrase	Приведение POS к каноническому стандарту (prepositional construction → prepositional phrase).
+S07306	207	POS_NORMALIZATION	part_of_speech	modal particle	particle	Приведение POS к каноническому стандарту (modal particle → particle).
+S06657-v135-01	224	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S08069-v135-01	229	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01597	231	POS_NORMALIZATION	part_of_speech	indefinite pronoun	pronoun	Приведение POS к каноническому стандарту (indefinite pronoun → pronoun).
+S01609	233	POS_NORMALIZATION	part_of_speech	negative pronoun	pronoun	Приведение POS к каноническому стандарту (negative pronoun → pronoun).
+S00082	240	POS_NORMALIZATION	part_of_speech	adjective/adverb	adverb	Приведение POS к каноническому стандарту (adjective/adverb → adverb).
+S00086	254	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01566-v135-01	270	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S07252	291	POS_NORMALIZATION	part_of_speech	modal particle	particle	Приведение POS к каноническому стандарту (modal particle → particle).
+S07275	315	POS_NORMALIZATION	part_of_speech	preposition/adverb	preposition	Приведение POS к каноническому стандарту (preposition/adverb → preposition).
+S06533	336	POS_NORMALIZATION	part_of_speech	pron/det	determiner	Приведение POS к каноническому стандарту (pron/det → determiner).
+S06667	359	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S02004	370	POS_NORMALIZATION	part_of_speech	subordinating conjunction	conjunction	Приведение POS к каноническому стандарту (subordinating conjunction → conjunction).
+S06658-v135-01	376	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S00154-v135-01	403	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S02094	422	POS_NORMALIZATION	part_of_speech	demonstrative pronoun	pronoun	Приведение POS к каноническому стандарту (demonstrative pronoun → pronoun).
+S01953	426	POS_NORMALIZATION	part_of_speech	adjective/predicative	adjective	Приведение POS к каноническому стандарту (adjective/predicative → adjective).
+S01927-v135-01	443	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S01767	452	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S01830-v135-01	492	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S00495-v135-01	547	POS_NORMALIZATION	part_of_speech	adverbial construction	adverbial phrase	Приведение POS к каноническому стандарту (adverbial construction → adverbial phrase).
+S01759-v135-01	568	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07541-v135-01	583	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+C-GOETHE-00354	608	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07602-v135-01	623	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S02267-v135-01	654	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01804	661	POS_NORMALIZATION	part_of_speech	adjective/interjection	adjective	Приведение POS к каноническому стандарту (adjective/interjection → adjective).
+S02450	775	POS_NORMALIZATION	part_of_speech	directional adverb	adverb	Приведение POS к каноническому стандарту (directional adverb → adverb).
+S00306	779	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S02164	805	POS_NORMALIZATION	part_of_speech	adjective / participle	adjective	Приведение POS к каноническому стандарту (adjective / participle → adjective).
+S01764-v136-01	848	POS_NORMALIZATION	part_of_speech	correlative conjunction	conjunction	Приведение POS к каноническому стандарту (correlative conjunction → conjunction).
+S00286-v136-01	874	POS_NORMALIZATION	part_of_speech	reflexive pronoun	pronoun	Приведение POS к каноническому стандарту (reflexive pronoun → pronoun).
+S00334-v136-01	875	POS_NORMALIZATION	part_of_speech	possessive determiner	determiner	Приведение POS к каноническому стандарту (possessive determiner → determiner).
+C-GOETHE-00518	893	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S02111	899	POS_NORMALIZATION	part_of_speech	preposition / adverb	preposition	Приведение POS к каноническому стандарту (preposition / adverb → preposition).
+S07639-v136-01	909	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+C-OXFORD_3000-00539-EXCEPT-CONJ	931	POS_NORMALIZATION	part_of_speech	conjunction phrase	conjunction	Приведение POS к каноническому стандарту (conjunction phrase → conjunction).
+S06808-v136-01	950	POS_NORMALIZATION	part_of_speech	adverbial construction	adverbial phrase	Приведение POS к каноническому стандарту (adverbial construction → adverbial phrase).
+S02877-v136-01	955	POS_NORMALIZATION	part_of_speech	correlative construction	conjunction	Приведение POS к каноническому стандарту (correlative construction → conjunction).
+S08959-v136-01	962	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S03398-v136-01	963	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S03398-v136-02	965	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S06746-v136-01	967	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07494-v136-01	970	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07494-v136-02	971	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01579-v136-01	1029	POS_NORMALIZATION	part_of_speech	predicative phrase	adjective phrase	Приведение POS к каноническому стандарту (predicative phrase → adjective phrase).
+S07404-v136-01	1035	POS_NORMALIZATION	part_of_speech	conjunctive adverb	adverb	Приведение POS к каноническому стандарту (conjunctive adverb → adverb).
+S00887-v136-02	1039	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S02635-v136-01	1042	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S08694-v136-02	1060	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S02633-v136-01	1070	POS_NORMALIZATION	part_of_speech	participle adjective	adjective	Приведение POS к каноническому стандарту (participle adjective → adjective).
+S08042-v136-01	1105	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07523-v136-01	1115	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+C-GOETHE-00658-GOING-ON	1150	POS_NORMALIZATION	part_of_speech	idiom	phrase	Приведение POS к каноническому стандарту (idiom → phrase).
+S02704-v136-01	1199	POS_NORMALIZATION	part_of_speech	word formation	prefix	Приведение POS к каноническому стандарту (word formation → prefix).
+S01948-v136-01	1209	POS_NORMALIZATION	part_of_speech	politeness particle	particle	Приведение POS к каноническому стандарту (politeness particle → particle).
+S05155-v136-01	1217	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S06726-v136-01	1218	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S05303-v136-02	1247	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S06745-v136-01	1284	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01540	1296	POS_NORMALIZATION	part_of_speech	interjection/particle	interjection	Приведение POS к каноническому стандарту (interjection/particle → interjection).
+S06711-v136-01	1304	POS_NORMALIZATION	part_of_speech	adverbial construction	adverbial phrase	Приведение POS к каноническому стандарту (adverbial construction → adverbial phrase).
+S07435-v136-01	1315	POS_NORMALIZATION	part_of_speech	prepositional construction	prepositional phrase	Приведение POS к каноническому стандарту (prepositional construction → prepositional phrase).
+S07598-v136-01	1318	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+C-GOETHE-00749	1319	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S06809-v137-01	1362	POS_NORMALIZATION	part_of_speech	adverb/particle	adverb	Приведение POS к каноническому стандарту (adverb/particle → adverb).
+S02351-v137-01	1473	POS_NORMALIZATION	part_of_speech	adjective construction	adjective phrase	Приведение POS к каноническому стандарту (adjective construction → adjective phrase).
+S02389-v137-01	1483	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+C-GOETHE-00910	1608	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S08036-v137-01	1669	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S02444-v137-01	1708	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S02018-v137-01	1865	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S03959-v137-01	1998	POS_NORMALIZATION	part_of_speech	demonstrative adjective	adjective	Приведение POS к каноническому стандарту (demonstrative adjective → adjective).
+S03961-v137-01	2014	POS_NORMALIZATION	part_of_speech	noun/ordinal	noun	Приведение POS к каноническому стандарту (noun/ordinal → noun).
+S01928-v137-02	2074	POS_NORMALIZATION	part_of_speech	participle/adjective	adjective	Приведение POS к каноническому стандарту (participle/adjective → adjective).
+S01944-v137-01	2106	POS_NORMALIZATION	part_of_speech	participle/adjective	adjective	Приведение POS к каноническому стандарту (participle/adjective → adjective).
+C-OXFORD_3000-01192	2114	POS_NORMALIZATION	part_of_speech	adjective/adverb	adverb	Приведение POS к каноническому стандарту (adjective/adverb → adverb).
+S00739-v137-01	2141	POS_NORMALIZATION	part_of_speech	reflexive verb phrase	verb phrase	Приведение POS к каноническому стандарту (reflexive verb phrase → verb phrase).
+S07603	2269	POS_NORMALIZATION	part_of_speech	predicative adjective	adjective	Приведение POS к каноническому стандарту (predicative adjective → adjective).
+S04400-v138-01	2297	POS_NORMALIZATION	part_of_speech	directional adverb	adverb	Приведение POS к каноническому стандарту (directional adverb → adverb).
+S04476	2410	POS_NORMALIZATION	part_of_speech	imperative	verb	Приведение POS к каноническому стандарту (imperative → verb).
+S02090-v138-01	2448	POS_NORMALIZATION	part_of_speech	response formula	interjection	Приведение POS к каноническому стандарту (response formula → interjection).
+S02090-v138-02	2449	POS_NORMALIZATION	part_of_speech	response formula	interjection	Приведение POS к каноническому стандарту (response formula → interjection).
+S04390-v138-01	2546	POS_NORMALIZATION	part_of_speech	time expression	adverbial phrase	Приведение POS к каноническому стандарту (time expression → adverbial phrase).
+S01810	2917	POS_NORMALIZATION	part_of_speech	adjective/adverb	adjective	Приведение POS к каноническому стандарту (adjective/adverb → adjective).
+S01981	2945	POS_NORMALIZATION	part_of_speech	adverb/preposition	adverb	Приведение POS к каноническому стандарту (adverb/preposition → adverb).
+S05135	3030	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S04881	3094	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S07481	3566	POS_NORMALIZATION	part_of_speech	phrasal verb	verb phrase	Приведение POS к каноническому стандарту (phrasal verb → verb phrase).
+S09393-v135-01	3633	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S04165	3646	POS_NORMALIZATION	part_of_speech	predicative	verb phrase	Приведение POS к каноническому стандарту (predicative → verb phrase).
+S08468-v135-01	3745	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S09354	3822	POS_NORMALIZATION	part_of_speech	verb colloquial	verb	Приведение POS к каноническому стандарту (verb colloquial → verb).
+S06427-v135-01	3856	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01537-v135-01	3899	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S06069	3917	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S01616-v135-01	3961	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S01622-v135-01	3967	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S06541	3980	POS_NORMALIZATION	part_of_speech	determiner/pronoun	determiner	Приведение POS к каноническому стандарту (determiner/pronoun → determiner).
+S01654	3995	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S01659-v135-01	3999	POS_NORMALIZATION	part_of_speech	title	noun	Приведение POS к каноническому стандарту (title → noun).
+S01676-v135-01	4017	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S01683	4020	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S06617-v135-01	4030	POS_NORMALIZATION	part_of_speech	ordinal	numeral	Приведение POS к каноническому стандарту (ordinal → numeral).
+S01704	4040	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07314-v135-01	4052	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S09360	4061	POS_NORMALIZATION	part_of_speech	verb colloquial	verb	Приведение POS к каноническому стандарту (verb colloquial → verb).
+S01768	4095	POS_NORMALIZATION	part_of_speech	adverb/preposition	adverb	Приведение POS к каноническому стандарту (adverb/preposition → adverb).
+S01721	4107	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07337-v135-01	4112	POS_NORMALIZATION	part_of_speech	superlative adverb	adverb	Приведение POS к каноническому стандарту (superlative adverb → adverb).
+S07313	4115	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S01824	4145	POS_NORMALIZATION	part_of_speech	adjective/determiner	adjective	Приведение POS к каноническому стандарту (adjective/determiner → adjective).
+S01826-v135-01	4147	POS_NORMALIZATION	part_of_speech	adjective construction	adjective phrase	Приведение POS к каноническому стандарту (adjective construction → adjective phrase).
+S00134	4149	POS_NORMALIZATION	part_of_speech	pron/det	pronoun	Приведение POS к каноническому стандарту (pron/det → pronoun).
+S01856-v135-01	4172	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07476-v135-01	4180	POS_NORMALIZATION	part_of_speech	adverbial construction	adverbial phrase	Приведение POS к каноническому стандарту (adverbial construction → adverbial phrase).
+S01873-v135-01	4197	POS_NORMALIZATION	part_of_speech	interrogative pronoun	pronoun	Приведение POS к каноническому стандарту (interrogative pronoun → pronoun).
+S01876-v135-01	4204	POS_NORMALIZATION	part_of_speech	ordinal	numeral	Приведение POS к каноническому стандарту (ordinal → numeral).
+S01887	4222	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S03465-v135-01	4228	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07403-v135-01	4267	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S01943-v135-01	4269	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07407	4275	POS_NORMALIZATION	part_of_speech	response formula	interjection	Приведение POS к каноническому стандарту (response formula → interjection).
+S01975-v135-01	4303	POS_NORMALIZATION	part_of_speech	title	noun	Приведение POS к каноническому стандарту (title → noun).
+S05576	4324	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S07517-v136-01	4394	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S07325-v136-01	4420	POS_NORMALIZATION	part_of_speech	verb construction	verb phrase	Приведение POS к каноническому стандарту (verb construction → verb phrase).
+S02167-v136-01	4493	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S07511-v136-01	4529	POS_NORMALIZATION	part_of_speech	determiner construction	determiner	Приведение POS к каноническому стандарту (determiner construction → determiner).
+S02234	4560	POS_NORMALIZATION	part_of_speech	noun plural	noun	Приведение POS к каноническому стандарту (noun plural → noun).
+S02242-v136-01	4569	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S03357-v136-01	4573	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S02283-v136-01	4611	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S02371-v136-01	4692	POS_NORMALIZATION	part_of_speech	predicative adjective	adjective	Приведение POS к каноническому стандарту (predicative adjective → adjective).
+S06214	4784	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S02513	4822	POS_NORMALIZATION	part_of_speech	ordinal numeral	numeral	Приведение POS к каноническому стандарту (ordinal numeral → numeral).
+S02561-v137-01	4862	POS_NORMALIZATION	part_of_speech	adjective/participle	adjective	Приведение POS к каноническому стандарту (adjective/participle → adjective).
+S02085-v137-01	4907	POS_NORMALIZATION	part_of_speech	reflexive verb phrase	verb phrase	Приведение POS к каноническому стандарту (reflexive verb phrase → verb phrase).
+S09015-v137-02	4948	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S02671-v137-01	4967	POS_NORMALIZATION	part_of_speech	reflexive/emphatic pronoun	pronoun	Приведение POS к каноническому стандарту (reflexive/emphatic pronoun → pronoun).
+S02763-v137-02	5061	POS_NORMALIZATION	part_of_speech	adjectival phrase	adjective phrase	Приведение POS к каноническому стандарту (adjectival phrase → adjective phrase).
+S08910	5110	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S02883-v138-01	5191	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S02901-v138-01	5207	POS_NORMALIZATION	part_of_speech	ordinal numeral	numeral	Приведение POS к каноническому стандарту (ordinal numeral → numeral).
+S00586-v138-01	5225	POS_NORMALIZATION	part_of_speech	comparative adjective	adjective	Приведение POS к каноническому стандарту (comparative adjective → adjective).
+S05378	5398	POS_NORMALIZATION	part_of_speech	verb colloquial	verb	Приведение POS к каноническому стандарту (verb colloquial → verb).
+S07261	5493	POS_NORMALIZATION	part_of_speech	adverb/conjunction	adverb	Приведение POS к каноническому стандарту (adverb/conjunction → adverb).
+S03179	5524	POS_NORMALIZATION	part_of_speech	abbreviation	noun	Приведение POS к каноническому стандарту (abbreviation → noun).
+C-GOETHE-03161-FOR-WHAT	5687	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S09355	5789	POS_NORMALIZATION	part_of_speech	verb legal	verb	Приведение POS к каноническому стандарту (verb legal → verb).
+S08674	5815	POS_NORMALIZATION	part_of_speech	relative adverb	adverb	Приведение POS к каноническому стандарту (relative adverb → adverb).
+S09286	5957	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+C-GOETHE-03374	6075	POS_NORMALIZATION	part_of_speech	conjunction phrase	conjunction	Приведение POS к каноническому стандарту (conjunction phrase → conjunction).
+S08178	6144	POS_NORMALIZATION	part_of_speech	relative pronoun	pronoun	Приведение POS к каноническому стандарту (relative pronoun → pronoun).
+S03871	6208	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S03873	6209	POS_NORMALIZATION	part_of_speech	possessive pronoun	pronoun	Приведение POS к каноническому стандарту (possessive pronoun → pronoun).
+S08845	6251	POS_NORMALIZATION	part_of_speech	collective noun	noun	Приведение POS к каноническому стандарту (collective noun → noun).
+S07322	6303	POS_NORMALIZATION	part_of_speech	noun/gerund	noun	Приведение POS к каноническому стандарту (noun/gerund → noun).
+S03999	6307	POS_NORMALIZATION	part_of_speech	substantivized adjective	noun	Приведение POS к каноническому стандарту (substantivized adjective → noun).
+S07251	6313	POS_NORMALIZATION	part_of_speech	possessive pronoun	pronoun	Приведение POS к каноническому стандарту (possessive pronoun → pronoun).
+C-GOETHE-03545-ON-WHAT	6384	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S04169	6475	POS_NORMALIZATION	part_of_speech	interrogative pronoun	pronoun	Приведение POS к каноническому стандарту (interrogative pronoun → pronoun).
+C-GOETHE-03619-CONTEXT	6519	POS_NORMALIZATION	part_of_speech	determiner phrase	determiner	Приведение POS к каноническому стандарту (determiner phrase → determiner).
+S04278	6588	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+C-GOETHE-03702	6674	POS_NORMALIZATION	part_of_speech	quantifier	determiner	Приведение POS к каноническому стандарту (quantifier → determiner).
+S04391	6695	POS_NORMALIZATION	part_of_speech	modal verb phrase	modal verb	Приведение POS к каноническому стандарту (modal verb phrase → modal verb).
+S07433	6752	POS_NORMALIZATION	part_of_speech	adjective/participle	adjective	Приведение POS к каноническому стандарту (adjective/participle → adjective).
+S08372	6847	POS_NORMALIZATION	part_of_speech	relative adverb	adverb	Приведение POS к каноническому стандарту (relative adverb → adverb).
+S04646	6946	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S04650	6949	POS_NORMALIZATION	part_of_speech	plural numeral	numeral	Приведение POS к каноническому стандарту (plural numeral → numeral).
+S04763	7067	POS_NORMALIZATION	part_of_speech	adjective/adverb	adverb	Приведение POS к каноническому стандарту (adjective/adverb → adverb).
+S04785	7087	POS_NORMALIZATION	part_of_speech	pronominal adverb	adverb	Приведение POS к каноническому стандарту (pronominal adverb → adverb).
+S08451	7088	POS_NORMALIZATION	part_of_speech	relative pronominal adverb	adverb	Приведение POS к каноническому стандарту (relative pronominal adverb → adverb).
+S04815	7114	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S08486	7163	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S04928	7238	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S08520	7239	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S04993	7308	POS_NORMALIZATION	part_of_speech	interrogative pronoun	pronoun	Приведение POS к каноническому стандарту (interrogative pronoun → pronoun).
+S05041	7361	POS_NORMALIZATION	part_of_speech	collective noun	noun	Приведение POS к каноническому стандарту (collective noun → noun).
+S08759	7475	POS_NORMALIZATION	part_of_speech	noun figurative	noun	Приведение POS к каноническому стандарту (noun figurative → noun).
+S05199	7518	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S05204	7522	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S08729-v139-01	7568	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S08734	7578	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S05345	7683	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S05363	7700	POS_NORMALIZATION	part_of_speech	verb vulgar	verb	Приведение POS к каноническому стандарту (verb vulgar → verb).
+S05371	7707	POS_NORMALIZATION	part_of_speech	verb colloquial	verb	Приведение POS к каноническому стандарту (verb colloquial → verb).
+S05374	7710	POS_NORMALIZATION	part_of_speech	noun vulgar	noun	Приведение POS к каноническому стандарту (noun vulgar → noun).
+S05251	7712	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S05422	7767	POS_NORMALIZATION	part_of_speech	noun archaic	noun	Приведение POS к каноническому стандарту (noun archaic → noun).
+S05420	7768	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S05429	7776	POS_NORMALIZATION	part_of_speech	noun legal	noun	Приведение POS к каноническому стандарту (noun legal → noun).
+S05445-v139-01	7801	POS_NORMALIZATION	part_of_speech	noun colloquial dated	noun	Приведение POS к каноническому стандарту (noun colloquial dated → noun).
+S04858-v139-01	7807	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S08847	7853	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S05501	7862	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S05503	7864	POS_NORMALIZATION	part_of_speech	collective noun	noun	Приведение POS к каноническому стандарту (collective noun → noun).
+S05509	7878	POS_NORMALIZATION	part_of_speech	substantivized adjective	noun	Приведение POS к каноническому стандарту (substantivized adjective → noun).
+S05532	7903	POS_NORMALIZATION	part_of_speech	proper noun plural	proper noun	Приведение POS к каноническому стандарту (proper noun plural → proper noun).
+S05537	7909	POS_NORMALIZATION	part_of_speech	noun feminine	noun	Приведение POS к каноническому стандарту (noun feminine → noun).
+S05548	7923	POS_NORMALIZATION	part_of_speech	noun masculine	noun	Приведение POS к каноническому стандарту (noun masculine → noun).
+S08892	7943	POS_NORMALIZATION	part_of_speech	noun technical	noun	Приведение POS к каноническому стандарту (noun technical → noun).
+S05586	7978	POS_NORMALIZATION	part_of_speech	noun legal	noun	Приведение POS к каноническому стандарту (noun legal → noun).
+S05590	7982	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S06034	8487	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S06264	8529	POS_NORMALIZATION	part_of_speech	substantivized adjective	noun	Приведение POS к каноническому стандарту (substantivized adjective → noun).
+S06075	8537	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S06107	8570	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S06120	8585	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S06172	8640	POS_NORMALIZATION	part_of_speech	proper_noun	proper noun	Приведение POS к каноническому стандарту (proper_noun → proper noun).
+S08485-v139-01	8658	POS_NORMALIZATION	part_of_speech	interrogative adverb	adverb	Приведение POS к каноническому стандарту (interrogative adverb → adverb).
+S09318	8688	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S09344	8705	POS_NORMALIZATION	part_of_speech	noun figurative	noun	Приведение POS к каноническому стандарту (noun figurative → noun).
+S06684-v139-01	8785	POS_NORMALIZATION	part_of_speech	interrogative clause	phrase	Приведение POS к каноническому стандарту (interrogative clause → phrase).
+S06341	8813	POS_NORMALIZATION	part_of_speech	singular noun	noun	Приведение POS к каноническому стандарту (singular noun → noun).
+S06356	8827	POS_NORMALIZATION	part_of_speech	noun masculine	noun	Приведение POS к каноническому стандарту (noun masculine → noun).
+S06376	8854	POS_NORMALIZATION	part_of_speech	verb colloquial	verb	Приведение POS к каноническому стандарту (verb colloquial → verb).
+S06429	8921	POS_NORMALIZATION	part_of_speech	noun masculine	noun	Приведение POS к каноническому стандарту (noun masculine → noun).
+S06462	8955	POS_NORMALIZATION	part_of_speech	substantivized adjective	noun	Приведение POS к каноническому стандарту (substantivized adjective → noun).
+S09506	8957	POS_NORMALIZATION	part_of_speech	collective noun	noun	Приведение POS к каноническому стандарту (collective noun → noun).
+S01871	9004	POS_NORMALIZATION	part_of_speech	comparative adjective	adjective	Приведение POS к каноническому стандарту (comparative adjective → adjective).
+S04131	9005	POS_NORMALIZATION	part_of_speech	idiom	phrase	Приведение POS к каноническому стандарту (idiom → phrase).
+S07282	9006	POS_NORMALIZATION	part_of_speech	adjectival verb phrase	verb phrase	Приведение POS к каноническому стандарту (adjectival verb phrase → verb phrase).
+S08868	9012	POS_NORMALIZATION	part_of_speech	noun masculine	noun	Приведение POS к каноническому стандарту (noun masculine → noun).
+S08692	9034	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S02465	9035	POS_NORMALIZATION	part_of_speech	proper noun plural	proper noun	Приведение POS к каноническому стандарту (proper noun plural → proper noun).
+S09389	9044	POS_NORMALIZATION	part_of_speech	plural noun	noun	Приведение POS к каноническому стандарту (plural noun → noun).
+S08484	9065	POS_NORMALIZATION	part_of_speech	preposition phrase	prepositional phrase	Приведение POS к каноническому стандарту (preposition phrase → prepositional phrase).
+S08563	9076	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S05182	9082	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S08703	9087	POS_NORMALIZATION	part_of_speech	verb reflexive	reflexive verb	Приведение POS к каноническому стандарту (verb reflexive → reflexive verb).
+S08493	9094	POS_NORMALIZATION	part_of_speech	noun plural	noun	Приведение POS к каноническому стандарту (noun plural → noun).
