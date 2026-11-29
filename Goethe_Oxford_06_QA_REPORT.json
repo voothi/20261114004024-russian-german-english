@@ -1,10 +1,10 @@
 {
-  "zid": "20261129203300",
-  "parent_working_release": "20261129202700",
+  "zid": "20261129204100",
+  "parent_working_release": "20261129203300",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STAGE4_POS_FORMAT_AND_UK_SPELLING_NORMALIZATION",
-  "stage": "REMEDIATION_STAGE_4_COMPLETE_STAGE_5_OPEN",
-  "study_rows_before": 9130,
+  "kind": "STAGE5_FINAL_HTML_SPEAK_SANITIZATION_AND_IPA_CLEANUP",
+  "stage": "REMEDIATION_ALL_5_STAGES_COMPLETE",
+  "study_rows_before": 9129,
   "study_rows_after": 9129,
   "added_editorially_reviewed_study_rows": 0,
   "rejected_candidate_pairs_nonlist": 0,
@@ -147,7 +147,8 @@
     "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive.",
     "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
     "[20261129202700] Stage 3 integrated all 961 Stage C rows into frequency order (with 9 homonym guards and 9 core boosts) and demoted 26 register-skewed entries from Top 1000. Row count (9,130) and texts unchanged; Stages 4-5 (POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
-    "[20261129203300] Stage 4 normalized 112 POS labels to 22 canonical labels (275 rows), removed all 23 Cyrillic parentheticals in DE, cleaned 9 inflectional trailing-hyphen stems, and unified UK Oxford spelling in EN (merging 1 resulting behavior/behaviour duplicate; 9,130 -> 9129 rows). Stage 5 (HTML speak() sanitization & IPA cleanup) remains open."
+    "[20261129203300] Stage 4 normalized 112 POS labels to 22 canonical labels (275 rows), removed all 23 Cyrillic parentheticals in DE, cleaned 9 inflectional trailing-hyphen stems, and unified UK Oxford spelling in EN (merging 1 resulting behavior/behaviour duplicate; 9,130 -> 9129 rows). Stage 5 (HTML speak() sanitization & IPA cleanup) remains open.",
+    "[20261129204100] Stage 5 (final stage of 5-stage remediation) added cleanSpeakText() sanitization to speak() in 03_VIEW.html (167 DE + 152 EN entries), removed all 39 eSpeak (en)/(de) tags, synced 31 stale IPA entries from Stages 1-4, stripped grammar metalanguage from 10 IPA entries, and corrected 61 mangled loanword/anglicism IPA_DE entries. Remaining IPA is still approximate eSpeak output, not triple-Wiktionary verified."
   ],
   "checks": {
     "five_study_cols": true,
@@ -176,7 +177,11 @@
     "ipa_arrays_reordered_with_study_rows": true,
     "zero_cyrillic_in_de": true,
     "zero_cyrillic_in_en": true,
-    "pos_canonical_set_le_22": true
+    "pos_canonical_set_le_22": true,
+    "zero_espeak_lang_tags_in_ipa": true,
+    "all_ipa_non_empty": true,
+    "speak_sanitization_installed": true,
+    "all_5_remediation_stages_complete": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -272,5 +277,16 @@
   },
   "stage4_cyrillic_in_de_after": 0,
   "stage4_cyrillic_in_en_after": 0,
-  "stage4_remaining_de_prefix_hyphens": 10
+  "stage4_remaining_de_prefix_hyphens": 10,
+  "stage5_ipa_updates_total": 141,
+  "stage5_ipa_updates_by_category": {
+    "LOANWORD_IPA_DE": 61,
+    "ESPEAK_LANG_TAG": 38,
+    "STALE_IPA_SYNC": 31,
+    "GRAMMAR_META_IPA": 10,
+    "ESPEAK_TAG_AND_LOAN": 1
+  },
+  "stage5_speak_sanitized_de_rows": 167,
+  "stage5_speak_sanitized_en_rows": 152,
+  "stage5_espeak_lang_tags_remaining": 0
 }

@@ -1,9 +1,9 @@
 {
-  "zid": "20261129203300",
-  "release_type": "STAGE4_POS_FORMAT_AND_UK_SPELLING_NORMALIZATION",
-  "parent_release": "20261129202700",
-  "change_summary": "Этап 4: 112 меток POS приведены к 22 каноническим (275 строк); убраны все 23 кириллические вставки в de и 9 флективных обрывов с дефисом; унифицирована британская орфография en (behaviour, practise, cosy; program vs programme; слит 1 дубль behaviour → 9129 строк).",
-  "current_stage": "REMEDIATION_STAGE_4_COMPLETE_STAGE_5_OPEN",
+  "zid": "20261129204100",
+  "release_type": "STAGE5_FINAL_HTML_SPEAK_SANITIZATION_AND_IPA_CLEANUP",
+  "parent_release": "20261129203300",
+  "change_summary": "Этап 5 (финал 5-этапной доработки): добавлена санитизация озвучки cleanSpeakText() в 03_VIEW.html (167 DE + 152 EN); обновлено 141 IPA-записей (удалены все 39 тегов eSpeak (en)/(de), синхронизированы 31 строка после правок Этапов 1–4, убран грамматический метаязык в 10 строках, исправлены 61 заимствование/англицизм в IPA_DE). Состав словаря (9 129 строк) неизменен.",
+  "current_stage": "REMEDIATION_ALL_5_STAGES_COMPLETE",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -80,59 +80,59 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261129203300_Goethe_Oxford_01_INTENT.md",
+      "path": "20261129204100_Goethe_Oxford_01_INTENT.md",
       "role": "normative_intent",
-      "bytes": 103867,
-      "sha256": "99a85b390f2afd0ac25a5bb55299a813e3530ed063c75217b9fc8fd8bb688511"
+      "bytes": 107802,
+      "sha256": "e3f4506e445b5e4bba1c60a377f1d11098576527d65b62c532be338a03e66a0a"
     },
     {
       "order": 2,
-      "path": "20261129203300_Goethe_Oxford_02_STUDY.tsv",
+      "path": "20261129204100_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
       "bytes": 769786,
       "sha256": "ab8d7d92c5b519762e4653cf53dadd693ff2b04d171f1c50aab2890416d38490"
     },
     {
       "order": 3,
-      "path": "20261129203300_Goethe_Oxford_03_VIEW.html",
+      "path": "20261129204100_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
-      "bytes": 1508924,
-      "sha256": "f7dcf4f17e5b2cea28ee85c5a523f94262bb56267a5586c4c67dbfcc43132950"
+      "bytes": 1509336,
+      "sha256": "6a77e7e86efd3c6fde75deba0b078fa5d6fe8e2e7f230117060a117520ede200"
     },
     {
       "order": 4,
-      "path": "20261129203300_Goethe_Oxford_04_STATUS.tsv",
+      "path": "20261129204100_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
       "bytes": 218134,
       "sha256": "2d3c5852a237fee2a01930be51ffd248570f6351dddc782ccdbc699b6861798c"
     },
     {
       "order": 5,
-      "path": "20261129203300_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "path": "20261129204100_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
       "bytes": 4236695,
       "sha256": "381c39bcc3bca3a56bc627787bce9242cecab5bc084ae7776ae0227ffbcd626f"
     },
     {
       "order": 6,
-      "path": "20261129203300_Goethe_Oxford_06_QA_REPORT.json",
+      "path": "20261129204100_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 18243,
-      "sha256": "1f1ac76188181d24a3b196870d856124a7bcd377e611bdfb228b0f6c15561372"
+      "bytes": 19176,
+      "sha256": "003920fb8a9e7e36c44599761fa472d6bf67807bd1038f976f0141a825ac58e6"
     },
     {
       "order": 7,
-      "path": "20261129203300_Goethe_Oxford_07_MANIFEST.json",
+      "path": "20261129204100_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
     },
     {
       "order": 8,
-      "path": "20261129203300_Goethe_Oxford_STAGE4_CHANGES.tsv",
-      "role": "stage4_changelog",
-      "bytes": 58405,
-      "sha256": "ac610d573f887d354fce1050264ad422eb822bd265a59b5855e8a79c27bfe377"
+      "path": "20261129204100_Goethe_Oxford_STAGE5_HTML_IPA_LOG.tsv",
+      "role": "stage5_html_ipa_log",
+      "bytes": 24582,
+      "sha256": "6f23433e63973b58b8284343b79d1e3c40b48948fc4649566f054766e77bf7bf"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -160,6 +160,7 @@
     "20261129183609: Stage 1 fixes applied (44 rows); audit/ and sources/ snapshots from 20261114004024 not included because they were not attached to this run.",
     "20261129194700: Stage 2 deduplication merged 147 rows (9,277 -> 9130); audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
     "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session.",
-    "20261129203300: Stage 4 POS/format/UK-spelling normalization completed (317 field updates, 1 merged duplicate -> 9129 rows); Stage 5 (HTML IPA & speak()) open."
+    "20261129203300: Stage 4 POS/format/UK-spelling normalization completed (317 field updates, 1 merged duplicate -> 9129 rows); Stage 5 (HTML IPA & speak()) open.",
+    "20261129204100: Stage 5 completed (HTML speak() sanitization + 141 IPA fixes). All 5 remediation stages complete; audit/ and sources/ snapshots from 20261114004024 not attached in this session."
   ]
 }
