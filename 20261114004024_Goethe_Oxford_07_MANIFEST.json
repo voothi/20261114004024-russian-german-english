@@ -1,0 +1,188 @@
+{
+  "zid": "20261114004024",
+  "release_type": "STUDY_VIEW_MOBILE_ROW_FRAME_AND_SPEAKER_FIX",
+  "parent_release": "20261114003041",
+  "change_summary": "Учебный HTML: исправлена единая рамка текущей строки на телефоне (не отдельные обводки RU/DE/EN); кнопки звука заменены на 🔊 в списке и карточках. Данные STUDY, STATUS, SOURCE_TRACE и три исходных HTML не менялись.",
+  "current_stage": "C_OPEN_PER_SENSE_LEXICAL_AUDIT",
+  "historical_8349_source_ids_preserved": true,
+  "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
+  "original_source_snapshots": [
+    {
+      "key": "goethe",
+      "display": "Goethe German 5000",
+      "original": "20260716202200-goethe-german-5000-freq-en-ru.de(1).html",
+      "repo": "https://github.com/voothi/20260716201616-german-5000",
+      "count": 5009,
+      "online_url": "https://github.com/voothi/20260716201616-german-5000/blob/main/20260716202200-goethe-german-5000-freq-en-ru.de.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260716201616-german-5000/main/20260716202200-goethe-german-5000-freq-en-ru.de.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_10_SOURCE_GOETHE_5000.html",
+      "sha256": "771026d1a46f4caff98568a237b11de5a38995836c1e964067b546bfb4c31853",
+      "bytes": 1168984
+    },
+    {
+      "key": "oxford_3000",
+      "display": "Oxford 3000",
+      "original": "20260715160822-oxford-3000-freq-ru.en(2).html",
+      "repo": "https://github.com/voothi/20260715190122-oxford-3000-5000",
+      "count": 3001,
+      "online_url": "https://github.com/voothi/20260715190122-oxford-3000-5000/blob/main/20260715160822-oxford-3000-freq-ru.en.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260715190122-oxford-3000-5000/main/20260715160822-oxford-3000-freq-ru.en.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_11_SOURCE_OXFORD_3000.html",
+      "sha256": "d06984731fd0fcb83bcf530176564d957c497f78ec57fc919491d6f997a060c7",
+      "bytes": 512836
+    },
+    {
+      "key": "oxford_2000",
+      "display": "Oxford 5000 Expanded (additional 2000)",
+      "original": "20260715165539-oxford-5000-expanded-freq-ru.en(2).html",
+      "repo": "https://github.com/voothi/20260715190122-oxford-3000-5000",
+      "count": 1999,
+      "online_url": "https://github.com/voothi/20260715190122-oxford-3000-5000/blob/main/20260715165539-oxford-5000-expanded-freq-ru.en.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260715190122-oxford-3000-5000/main/20260715165539-oxford-5000-expanded-freq-ru.en.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_12_SOURCE_OXFORD_5000_EXPANDED.html",
+      "sha256": "a922eba1f82446434087a071fbb45791cf1d30b7e13e5f739c305a917c668ece",
+      "bytes": 347795
+    }
+  ],
+  "source_repositories": [
+    "https://github.com/voothi/20260716201616-german-5000",
+    "https://github.com/voothi/20260715190122-oxford-3000-5000"
+  ],
+  "record_counts": {
+    "study_rows": 9277,
+    "trace_rows": 9365,
+    "historical_source_ids": 8349,
+    "new_source_ids": 1016,
+    "linked_same_sense_source_refs": 0,
+    "documented_grammatical_forms": {
+      "GOETHE": 28,
+      "OXFORD": 10
+    },
+    "non_headword_pos_match_after_excluding_forms": {
+      "GOETHE": 147,
+      "OXFORD": 43
+    },
+    "statuses": {
+      "AI_OK": 9269,
+      "WIKTIONARY_VERIFIED": 8
+    },
+    "original_source_rows": 10009,
+    "not_headword_pos_match": {
+      "GOETHE": 174,
+      "OXFORD": 53
+    },
+    "source_sense_checks_addressed_this_release": 0,
+    "source_sense_links_reviewed_complete_scope_this_release": 0,
+    "source_sense_partial_review_this_release": 0,
+    "pending_source_sense_check_remaining": 0
+  },
+  "ordered_members": [
+    {
+      "order": 1,
+      "path": "20261114004024_Goethe_Oxford_01_INTENT.md",
+      "role": "normative_intent",
+      "bytes": 92017,
+      "sha256": "0a42e04295d286c6316e8673f42cda6629ea40d4759b73d580db7413b367c987"
+    },
+    {
+      "order": 2,
+      "path": "20261114004024_Goethe_Oxford_02_STUDY.tsv",
+      "role": "canonical_study",
+      "bytes": 782998,
+      "sha256": "9c99eb3cc8d1e19f22664cb14da299ea05dc48196b3d5b1bc4a8c57574329388"
+    },
+    {
+      "order": 3,
+      "path": "20261114004024_Goethe_Oxford_03_VIEW.html",
+      "role": "offline_view",
+      "bytes": 1516556,
+      "sha256": "6bb7e5dd4b8dde7aa0213f87913c49b276dfa8201c8ee12e82d9b70845ba864b"
+    },
+    {
+      "order": 4,
+      "path": "20261114004024_Goethe_Oxford_04_STATUS.tsv",
+      "role": "current_status",
+      "bytes": 204089,
+      "sha256": "2fb29ccb58f348e3181663a0e4a9297e19bb6b0b5053526dd12b62b85e4e80e9"
+    },
+    {
+      "order": 5,
+      "path": "20261114004024_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "role": "source_trace",
+      "bytes": 4210038,
+      "sha256": "2e8f3b283fe62cef09db05431a78fb6731885225a345d59a16d03323d5f7bb4f"
+    },
+    {
+      "order": 6,
+      "path": "20261114004024_Goethe_Oxford_06_QA_REPORT.json",
+      "role": "qa_report",
+      "bytes": 13980,
+      "sha256": "ebf34561bb915219f82a7987860807e74f08f47982d03c588e5697c7a0b17af1"
+    },
+    {
+      "order": 7,
+      "path": "20261114004024_Goethe_Oxford_07_MANIFEST.json",
+      "role": "manifest",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "order": 8,
+      "path": "audit/20261114004024_Goethe_Oxford_08_SOURCE_COVERAGE.tsv",
+      "role": "coverage_register",
+      "bytes": 4279756,
+      "sha256": "14bd4dbcbcee04cbaf4e75fe5b36e0900357ebeaccdeadaf430d95b27850e2b7"
+    },
+    {
+      "order": 9,
+      "path": "audit/20261114004024_Goethe_Oxford_09_COVERAGE_NOTE.md",
+      "role": "coverage_note",
+      "bytes": 11655,
+      "sha256": "5c010cd69752c9d90a09c8346a3b910bd1db6468c2875d87cc93c51eb31f157e"
+    },
+    {
+      "order": 10,
+      "path": "sources/20261114004024_Goethe_Oxford_10_SOURCE_GOETHE_5000.html",
+      "role": "source_goethe",
+      "bytes": 1168984,
+      "sha256": "771026d1a46f4caff98568a237b11de5a38995836c1e964067b546bfb4c31853"
+    },
+    {
+      "order": 11,
+      "path": "sources/20261114004024_Goethe_Oxford_11_SOURCE_OXFORD_3000.html",
+      "role": "source_oxford_3000",
+      "bytes": 512836,
+      "sha256": "d06984731fd0fcb83bcf530176564d957c497f78ec57fc919491d6f997a060c7"
+    },
+    {
+      "order": 12,
+      "path": "sources/20261114004024_Goethe_Oxford_12_SOURCE_OXFORD_5000_EXPANDED.html",
+      "role": "source_oxford_2000",
+      "bytes": 347795,
+      "sha256": "a922eba1f82446434087a071fbb45791cf1d30b7e13e5f739c305a917c668ece"
+    }
+  ],
+  "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
+  "self_sha256": null,
+  "limitations": [
+    "Coarse lemma/POS diagnostic is not semantic verification.",
+    "Existing sense links concern only particular documented expressions, not entire source entries.",
+    "Unchanged source HTML snapshots; no new external Wiktionary verification.",
+    "The empty Goethe source headword row and das Grüne / die Grünen mismatch are unresolved source defects.",
+    "[20261113121224] Only 6 narrow editorial senses, 1 documented variant; 10,009 source senses are not fully validated.",
+    "[20261113123835] The complete 10,009 source-sense audit is still open; new items are editorial AI_OK, not Wiktionary-verified.",
+    "Контроль 65 позиций ограничен явно указанным узким значением, полное смысловое покрытие 10 009 позиций не заявлено.",
+    "Представлена проверка лишь конкретных значений 75 исходных позиций; для многозначных слов это не доказывает полное покрытие всех смыслов.",
+    "Охват 75 выбранных исходных глосс не подтверждает смысловую проверку всех 10 009 строк или полисемии каждого слова.",
+    "От 64 исходных адресных конфликтов 20 сохраняют полисемическую/грамматическую нерешённость; не закрывать их формальной заменой POS.",
+    "Внешняя проверка Duden и Oxford не является полным аудитом трёх Wiktionary.",
+    "20261113185210: 15/20 narrow source meanings addressed; 5 remain open, no comprehensive all-10009 source sense audit.",
+    "Exceptions outside target source list are documented within the existing coverage register.",
+    "20261113190342: 4/5 targeted source issues resolved, 1 Goethe blank source form unresolved. 36 selected rough POS/gloss mismatches manually reviewed; full 10 009 source sense QA still pending.",
+    "Dictionary definitions from Duden/Langenscheidt/Oxford used for narrow cases, not external triple-Wiktionary verification.",
+    "20261113191516: source Goethe #01680 resolved from same-project raw frequency TSV; original HTML unchanged. The absence of remaining identity defects is NOT completion of full 10009-sense semantic audit.",
+    "20261113191516: all 10009 source rows have 9987 explicit study links or 22 documented inflection/base links; coarse lemma/POS mismatch 190 remains. No new Wiktionary three-source verifications.",
+    "20261113211232: view-only release, original data and incomplete semantic QA unchanged.",
+    "20261114004024: IPA is machine-generated approximated pronunciation (eSpeak), not checked against Wiktionary. Semantic audit unchanged."
+  ]
+}

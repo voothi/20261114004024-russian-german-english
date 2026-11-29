@@ -1,0 +1,183 @@
+{
+  "zid": "20261114004024",
+  "parent_working_release": "20261114003041",
+  "parent_semantic_lexical_release": "20261111183718",
+  "kind": "STUDY_VIEW_MOBILE_ROW_FRAME_AND_SPEAKER_FIX",
+  "stage": "C_OPEN_REMAINDER_AND_PER_SENSE_VALIDATION",
+  "study_rows_before": 9277,
+  "study_rows_after": 9277,
+  "added_editorially_reviewed_study_rows": 0,
+  "rejected_candidate_pairs_nonlist": 0,
+  "shared_source_refs_linked_without_duplicate": 0,
+  "historical_source_ids_preserved": 8349,
+  "source_trace_rows_after": 9365,
+  "status_counts": {
+    "AI_OK": 9269,
+    "WIKTIONARY_VERIFIED": 8
+  },
+  "original_source_rows": 10009,
+  "source_rows_by_group": {
+    "GOETHE": 5009,
+    "OXFORD_3000": 3001,
+    "OXFORD_2000": 1999
+  },
+  "source_coverage_recomputed": {
+    "GOETHE": {
+      "source_rows": 5009,
+      "by_match_type": {
+        "HEADWORD_POS_MATCH": 4835,
+        "HEADWORD_POS_MISMATCH": 54,
+        "NO_LITERAL_MATCH": 21,
+        "EXPRESSION_ONLY": 99
+      },
+      "with_counterpart_lexical_candidate": 3968
+    },
+    "OXFORD": {
+      "source_rows": 5000,
+      "by_match_type": {
+        "HEADWORD_POS_MATCH": 4947,
+        "EXPRESSION_ONLY": 32,
+        "NO_LITERAL_MATCH": 8,
+        "HEADWORD_POS_MISMATCH": 13
+      },
+      "with_counterpart_lexical_candidate": 3567
+    }
+  },
+  "non_headword_pos_match_before": {
+    "GOETHE": 175,
+    "OXFORD": 53
+  },
+  "non_headword_pos_match_after": {
+    "GOETHE": 174,
+    "OXFORD": 53
+  },
+  "documented_grammatical_form_links": {
+    "GOETHE": 28,
+    "OXFORD": 10
+  },
+  "non_headword_pos_match_after_excluding_documented_forms": {
+    "GOETHE": 147,
+    "OXFORD": 43
+  },
+  "semantic_source_coverage_verified": false,
+  "all_source_senses_validated": false,
+  "new_entries_in_both_lemma_lists": false,
+  "new_entries_external_wiktionary_verified": 0,
+  "new_source_record_provenance": {
+    "id_prefix": "C-GOETHE-* or C-OXFORD_3000-* or C-OXFORD_2000-*",
+    "located_in": "SOURCE_TRACE.proof_scope and SOURCE_COVERAGE.editorial_evidence/exception"
+  },
+  "source_html_snapshots_embedded": [
+    {
+      "key": "goethe",
+      "display": "Goethe German 5000",
+      "original": "20260716202200-goethe-german-5000-freq-en-ru.de(1).html",
+      "repo": "https://github.com/voothi/20260716201616-german-5000",
+      "count": 5009,
+      "online_url": "https://github.com/voothi/20260716201616-german-5000/blob/main/20260716202200-goethe-german-5000-freq-en-ru.de.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260716201616-german-5000/main/20260716202200-goethe-german-5000-freq-en-ru.de.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_10_SOURCE_GOETHE_5000.html",
+      "sha256": "771026d1a46f4caff98568a237b11de5a38995836c1e964067b546bfb4c31853",
+      "bytes": 1168984
+    },
+    {
+      "key": "oxford_3000",
+      "display": "Oxford 3000",
+      "original": "20260715160822-oxford-3000-freq-ru.en(2).html",
+      "repo": "https://github.com/voothi/20260715190122-oxford-3000-5000",
+      "count": 3001,
+      "online_url": "https://github.com/voothi/20260715190122-oxford-3000-5000/blob/main/20260715160822-oxford-3000-freq-ru.en.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260715190122-oxford-3000-5000/main/20260715160822-oxford-3000-freq-ru.en.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_11_SOURCE_OXFORD_3000.html",
+      "sha256": "d06984731fd0fcb83bcf530176564d957c497f78ec57fc919491d6f997a060c7",
+      "bytes": 512836
+    },
+    {
+      "key": "oxford_2000",
+      "display": "Oxford 5000 Expanded (additional 2000)",
+      "original": "20260715165539-oxford-5000-expanded-freq-ru.en(2).html",
+      "repo": "https://github.com/voothi/20260715190122-oxford-3000-5000",
+      "count": 1999,
+      "online_url": "https://github.com/voothi/20260715190122-oxford-3000-5000/blob/main/20260715165539-oxford-5000-expanded-freq-ru.en.html",
+      "raw_url": "https://raw.githubusercontent.com/voothi/20260715190122-oxford-3000-5000/main/20260715165539-oxford-5000-expanded-freq-ru.en.html",
+      "dest": "sources/20261114004024_Goethe_Oxford_12_SOURCE_OXFORD_5000_EXPANDED.html",
+      "sha256": "a922eba1f82446434087a071fbb45791cf1d30b7e13e5f739c305a917c668ece",
+      "bytes": 347795
+    }
+  ],
+  "limitations": [
+    "Заголовочное совпадение леммы/POS — только предварительный признак, а не полноценный смысловой аудит.",
+    "Дополнительно просмотренные исходные позиции подтверждены только в явно указанном узком значении/контексте; остальные значения исходных лемм остаются открытыми.",
+    "Для EU, SPD, BGB в Goethe нет точного самостоятельного эквивалента-имени в Oxford, использованы обоснованные английские справочные выражения.",
+    "Никакого нового внешнего Wiktionary-аудита не выполнено; существующие 8 документированных статусов сохранены.",
+    "Некоторые новые тройки содержат выражение из слов целевого списка или помеченный внесписочный перевод; они не означают наличие отдельной леммы в другом исходном перечне.",
+    "Входные метки POS некоторых немецких и английских исходных строк грубые либо ошибочны; контекст и конкретное значение подтверждены только адресно для внесённых решений.",
+    "Выпуск 20261113105343: 30 смыслов приняты редакционно, а не после трёх Wiktionary; 9 точных переводов/имен помечены как внесписочные исключения.",
+    "Наличие исходной леммы в выражении и совпадение POS автоматически не доказывает совпадение всех значений; оставшиеся позиции нуждаются в адресной проверке.",
+    "[20261113111928] Source defects GOETHE:01680 and GOETHE:01020 documented, not resolved.",
+    "[20261113111928] 16 new narrow editorial meanings; expressions and proper names are not automatically independent Oxford headwords.",
+    "[20261113121224] Six narrow editorial meanings and one variant link; not a comprehensive audit of 10,009 source entries.",
+    "[20261113121224] The adjective rezent is explicitly outside the Goethe list and is not relabelled as an in-list item.",
+    "[20261113123835] Four source distinctions added; #7653 study lemma and trace corrected; not a complete semantic review of all original meanings.",
+    "[20261113123835] Goethe source #01680 remains defective (blank DE lemma) and was not hallucinated.",
+    "Адресно проверены 65 исходных позиций по конкретным значениям и имеющимся учебным строкам; это не полная проверка всех значений каждой леммы.",
+    "Грубая диагностика 205 (Goethe 154 / Oxford 51) не пересматривалась: формы и выражения по-прежнему могут находиться в ней.",
+    "Новых смысловых строк не создано, 0 новых внешних статусов Wiktionary; часть проверенных случаев оставлена открытой из-за полисемии/POS.",
+    "Адресно рассмотрено 75 исходных позиций (50 Goethe, 20 Oxford 3000, 5 Oxford 2000): 41 исходных глосс связано с существующими строками, 34 оставлено открытыми из-за явно описанных неполных значений/POS.",
+    "По двум адресным случаям использованы Oxford и Duden; эти проверки не являются полной трёхсловарной Wiktionary-проверкой и не изменяют статус WIKTIONARY_VERIFIED.",
+    "Полный смысловой аудит всех 10 009 исходных записей не завершён; показатель 205 лемма/POS не менялся.",
+    "Адресно рассмотрены 75 позиций (50 Goethe, 20 Oxford 3000, 5 Oxford 2000): 47 исходных глосс представлены в существующих строках, 28 требуют уточнения; статус REVIEW в STUDY не пересчитывался.",
+    "Сверка двух проблемных случаев с Duden и Oxford не является аудиторской проверкой трёх Wiktionary: внешних WIKTIONARY_VERIFIED не добавлено.",
+    "Полный смысловой аудит 10 009 исходных позиций не завершён; грубый остаток леммы/POS 205 не менялся.",
+    "В этой партии рассмотрены все 64 адресные исходные позиции: 44 узких глосс связаны с конкретными строками, 20 остаются открыты с отдельными причинами.",
+    "17 новых строк STUDY и 2 уточнения не равны сквозной проверке значений всех 10 009 источников.",
+    "Ни одна из 17 новых строк не получила WIKTIONARY_VERIFIED: словарь Duden и Oxford использованы только для ограниченных смысловых проверок.",
+    "[20261113185210] По всем 20 открытым адресным случаям вынесено редакционное решение: 15 узких случаев закрыты, 5 остаются открыты с причинами; это НЕ аудит всех 10 009 значений.",
+    "Показатель неполных буквальных/POS совпадений основан только на правилах match_type и документации форм; он не заменяет смысловой аудит.",
+    "Внесписочные справочные эквиваленты указаны в SOURCE_COVERAGE.exception; это не новые Goethe-леммы.",
+    "[20261113190342] 4 исходных адресных вопроса решены узкими значениями; один дефект Goethe:01680 остаётся неразрешённым.",
+    "36 дополнительных диагностических позиций проверены только по существующим узким глоссам/частям речи, не весь диапазон значений и не 10 009 исходных записей.",
+    "Понижение остатка lemma/POS на 1 относится только к Oxford nursing прилагательному, не к полной смысловой проверке.",
+    "[20261113191516] GOETHE:01680 restored from an alternate TSV at the same original repository (data row 1680). Original HTML still has a blank lemma, and remains byte-identical. Source identity is recovered in existing SOURCE_COVERAGE only.",
+    "[20261113191516] Global technical integrity validation completed: every one of 10 009 source entries now links to a valid STUDY rank, or is one of the 22 inflection/form entries with a documented valid base rank. This proves references, not complete semantic equivalence.",
+    "[20261113191516] Coarse lemma/POS mismatches: Goethe 147, Oxford 43 (total 190); still not full source-sense audit. The earlier statuses AI_OK are not upgraded to verified via this technical scan.",
+    "[20261113211232] Only offline learning VIEW redesigned; no lexical or verification edits, full semantic QA remains open.",
+    "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA."
+  ],
+  "checks": {
+    "five_study_cols": true,
+    "all_pos_filled": true,
+    "three_status_cols": true,
+    "old_8349_source_ids_preserved": true,
+    "all_new_source_rows_have_status_and_trace": true,
+    "original_10009_coverage_rows_preserved": true,
+    "html_exactly_reflects_new_study_and_status": true,
+    "live_links_in_html_resolve": true,
+    "all_documented_source_forms_have_existing_canonical_base_ids": true,
+    "source_refs_for_all_new_entries_exist": true,
+    "three_source_html_byte_identical_to_previous": true,
+    "legacy_verified_count_preserved": true,
+    "linked_existing_ranks_checked": true,
+    "new_source_record_provenance_checked": true,
+    "all_previous_study_rows_unchanged": true,
+    "all_previous_trace_rows_unchanged": true,
+    "all_previous_status_rows_unchanged": true,
+    "source_html_byte_identical_to_previous": true
+  },
+  "new_source_records": {
+    "editorially_selected": 0,
+    "linked_existing_editorially_reviewed": 0,
+    "coarse_remaining_after_forms": {
+      "GOETHE": 147,
+      "OXFORD": 43
+    },
+    "unverified_source_meanings_not_waived": true,
+    "explicit_out_of_target_list_exceptions_new": 0,
+    "documented_source_defects_unresolved": []
+  },
+  "targeted_source_rows_scoped_reviewed_this_release": 0,
+  "targeted_source_rows_confirmed_narrow_sense_this_release": 0,
+  "targeted_source_rows_partially_reviewed_still_open_this_release": 0,
+  "pending_source_sense_check_before": 0,
+  "pending_source_sense_check_after": 0
+}
