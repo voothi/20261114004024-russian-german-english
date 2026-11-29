@@ -172,7 +172,7 @@ ru	de	en	part_of_speech	common_rank
 прямо сейчас	gerade	right now	adverb	171
 с, начиная с определённого времени	seit	since	preposition	172
 старый	alt	old	adjective	173
-сам	selbst	himself	pron/det	174
+он сам (усилительное)	er selbst	himself	pron/det	174
 брать, взять что-либо	nehmen	take	verb	175
 пока, в то время как (одновременность)	während	while	conjunction	176
 тогда как (противопоставление)	wohingegen	whereas	conjunction	177
@@ -244,7 +244,7 @@ ru	de	en	part_of_speech	common_rank
 успевать на транспорт (до отправления)	erreichen	catch	verb	243
 четыре	vier	four	numeral	244
 число (количественная величина)	die Zahl	number	noun	245
-далеко	weit	far	adjective	246
+далеко	weit	far	adverb	246
 называть (давать имя)	benennen	name	verb	247
 совсем (полностью)	ganz	completely	adverb	248
 вопрос (то, о чём спрашивают)	die Frage	question	noun	249
@@ -312,7 +312,7 @@ ru	de	en	part_of_speech	common_rank
 в действительности	tatsächlich	in fact	adverb	311
 пять	fünf	five	numeral	312
 способ, образ действий	die Weise	way	noun	313
-хотя	obwohl	albeit	conjunction	314
+хотя и (уступительная оговорка без глагола)	wenngleich	albeit	conjunction	314
 группа (совокупность людей или предметов)	die Gruppe	group	noun	315
 группа, компания людей (разговорное обозначение в английском)	die Gruppe (von Leuten)	bunch (of people)	noun	316
 кластер (группа сходных объектов)	das Cluster	cluster	noun	317
@@ -2487,7 +2487,7 @@ ru	de	en	part_of_speech	common_rank
 грант, финансирование проекта	die Förderung	grant	noun	2486
 размещать человека в помещении	jemanden unterbringen (+ Akkusativ)	accommodate	verb phrase	2487
 обменивать одно на другое	tauschen	exchange	verb	2488
-обмениваться вещами или сведениями	austauschen	exchange	verb	2489
+обмениваться сведениями или мнениями	sich austauschen	exchange	reflexive verb	2489
 художественное оформление	die Gestaltung	design	noun	2490
 последовательность шагов	die Reihenfolge	sequence	noun	2491
 великолепный, роскошный по виду	prächtig	magnificent	adjective	2492
@@ -8260,9 +8260,9 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 чистить зубы	sich die Zähne putzen	brush one's teeth	verb	8259
 экологическая ниша вида	die ökologische Nische	ecological niche	noun	8260
 этика, система нравственных норм	die Ethik	ethics	noun	8261
-этот (указательное местоимение)	dies	this	pronoun	8262
+это (указательное местоимение, средний род)	dies	this	pronoun	8262
 весь (целиком)	all	all	determiner	8263
-другой (из нескольких)	andere	other	pronoun	8264
+другие (прочие лица или предметы)	andere	other	pronoun	8264
 уже (к настоящему моменту)	schon	already	adverb	8265
 там (в том месте)	dort	there	adverb	8266
 называть (давать имя)	nennen	name	verb	8267
@@ -8324,7 +8324,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 прощать	verzeihen	forgive	verb	8323
 у (возле места)	an	at	preposition	8324
 быть вынужденным (долженствовать)	müssen	have to	modal verb	8325
-следовало бы (совет)	sollen	should	modal verb	8326
+следовало бы (совет, рекомендация)	sollte	should	modal verb	8326
 на (поверхности)	auf	upon	preposition	8327
 часто	oft	often	adverb	8328
 хотя (уступительный союз)	obwohl	though	conjunction	8329
@@ -8441,7 +8441,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 мгновенно	sofort	instantly	adverb	8440
 тонна (единица массы)	die Tonne	ton	noun	8441
 по-видимому	scheinbar	seemingly	adverb	8442
-удачливый	glücklich	fortunate	adjective	8443
+удачный, благоприятный (о стечении обстоятельств)	glücklich	fortunate	adjective	8443
 способность (возможность делать)	die Fähigkeit	capability	noun	8444
 тюрьма	das Gefängnis	jail	noun	8445
 суровый (жёсткий)	hart	harsh	adjective	8446
@@ -8490,7 +8490,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 вокруг (места)	um	around	preposition	8489
 никакой (отрицательное определение)	kein	no	determiner	8490
 позволять	lassen	let	verb	8491
-который (вопросительное слово)	welch	which	pronoun	8492
+какой, который (вопросительное слово)	welcher	which	pronoun	8492
 делать (совершать действие)	tun	do	verb	8493
 ставить (помещать)	setzen	put	verb	8494
 торговать	handeln	trade	verb	8495
@@ -8499,7 +8499,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 просить	bitten	ask	verb	8498
 звать (окликать)	rufen	call	verb	8499
 весь (целый)	gesamt	whole	adjective	8500
-двигаться	bewegen	move	verb	8501
+двигаться	sich bewegen	move	reflexive verb	8501
 замечать	merken	notice	verb	8502
 сообщать (докладывать)	berichten	report	verb	8503
 требовать	fordern	demand	verb	8504
@@ -8509,13 +8509,13 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 желать	wünschen	wish	verb	8508
 служить (выполнять функцию)	dienen	serve	verb	8509
 очевидный (явный)	offenbar	apparent	adjective	8510
-участвовать	beteiligen	participate	verb	8511
+участвовать	sich beteiligen	participate	reflexive verb	8511
 платить	bezahlen	pay	verb	8512
 убеждать	überzeugen	convince	verb	8513
 сообщать (информировать)	mitteilen	inform	verb	8514
 требовать (запрашивать)	verlangen	demand	verb	8515
 направлять (в определённую сторону)	richten	direct	verb	8516
-обсуждать (затрагивать вопрос)	eingehen	discuss	verb	8517
+затрагивать вопрос, подробно останавливаться на теме	auf etwas eingehen	discuss	verb phrase	8517
 полный (совершенный)	total	complete	adjective	8518
 менять	wechseln	change	verb	8519
 поддерживать (развитие)	fördern	support	verb	8520
@@ -8564,7 +8564,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 возможно (может быть)	womöglich	possibly	adverb	8563
 бесконечный	unendlich	endless	adjective	8564
 усилие	die Mühe	effort	noun	8565
-отступать (уходить)	zurückziehen	withdraw	verb	8566
+отступать (отходить назад)	sich zurückziehen	withdraw	reflexive verb	8566
 доказывать	nachweisen	prove	verb	8567
 открывать	aufmachen	open	verb	8568
 проистекать (быть следствием)	resultieren	result	verb	8569
@@ -8588,13 +8588,13 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 выдерживать (переносить)	aushalten	endure	verb	8587
 серьёзный (вдумчивый)	ernsthaft	serious	adjective	8588
 факт	der Fakt	fact	noun	8589
-распространяться	ausbreiten	spread	verb	8590
+распространяться	sich ausbreiten	spread	reflexive verb	8590
 подниматься (увеличиваться)	ansteigen	rise	verb	8591
 принимать (получать)	empfangen	receive	verb	8592
 расстояние	die Distanz	distance	noun	8593
 обдумывать (учитывать)	bedenken	consider	verb	8594
-прислоняться	lehnen	lean	verb	8595
-приближаться	nähern	approach	verb	8596
+прислоняться	sich lehnen	lean	reflexive verb	8595
+приближаться	sich nähern	approach	reflexive verb	8596
 принцип	der Grundsatz	principle	noun	8597
 предоставлять	gewähren	grant	verb	8598
 дедушка	der Opa	grandfather	noun	8599
@@ -8626,7 +8626,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 дополнительный	zusätzlich	extra	adjective	8625
 лист (бумаги)	das Blatt	sheet	noun	8626
 карта (карточка)	die Karte	card	noun	8627
-слушать	hören	listen	verb	8628
+слушать (внимательно)	zuhören	listen	verb	8628
 программа	das Programm	programme	noun	8629
 результат	das Ergebnis	outcome	noun	8630
 тема	das Thema	topic	noun	8631
@@ -8642,7 +8642,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 среди	unter	amid	preposition	8641
 соблюдать (требования)	einhalten	comply	verb	8642
 больше	mehr	more	adverb	8643
-чей (принадлежащий которым)	deren	whose	pronoun	8644
+чьи, которой, которых (относительное местоимение)	deren	whose	pronoun	8644
 различный	unterschiedlich	different	adjective	8645
 за (на единицу измерения)	per	per	preposition	8646
 хватать (схватывать)	fassen	grab	verb	8647
@@ -8659,7 +8659,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 согласно (чьему-либо утверждению)	zufolge	according to	preposition	8658
 ответственный (за что-либо)	zuständig	responsible	adjective	8659
 в любом случае	ohnehin	anyway	adverb	8660
-экономика как наука	die Vwl	economics	noun	8661
+экономика как наука	die VWL	economics	noun	8661
 когда-то	einst	once	adverb	8662
 настаивать	drängen	insist	verb	8663
 законный	gesetzlich	legal	adjective	8664
@@ -8692,7 +8692,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 вещи (разговорное)	das Zeug	stuff	noun	8691
 смотреть (разговорное)	angucken	look	verb	8692
 совет (подсказка)	der Tipp	tip	noun	8693
-приветствовать	grüssen	greet	verb	8694
+приветствовать	grüßen	greet	verb	8694
 показывать (указывать)	aufzeigen	show	verb	8695
 подметать	kehren	sweep	verb	8696
 выбирать	aussuchen	choose	verb	8697
@@ -8738,7 +8738,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 сожалеть	bedauern	regret	verb	8737
 диктовать (предписывать)	vorschreiben	dictate	verb	8738
 подробный	detailliert	detailed	adjective	8739
-советоваться (с экспертами)	heranziehen	consult	verb	8740
+привлекать (экспертов, источники для консультации)	heranziehen	consult	verb	8740
 увеличение	die Zunahme	increase	noun	8741
 нигде	nirgendwo	nowhere	adverb	8742
 нынешний	jetzig	current	adjective	8743
@@ -8764,17 +8764,17 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 удовлетворять (требованиям)	befriedigen	satisfy	verb	8763
 обычный (стандартный)	regulär	regular	adjective	8764
 местный	örtlich	local	adjective	8765
-специализироваться	spezialisieren	specialize	verb	8766
+специализироваться	sich spezialisieren	specialize	reflexive verb	8766
 бывший	einstig	former	adjective	8767
 умелый	geschickt	skilled	adjective	8768
-включать (в себя)	einschliessen	include	verb	8769
+включать (в себя)	einschließen	include	verb	8769
 популярный	populär	popular	adjective	8770
 инвестор	der Anleger	investor	noun	8771
 посещать	aufsuchen	visit	verb	8772
 повышать (поднимать)	anheben	raise	verb	8773
 вывод (заключение)	das Fazit	conclusion	noun	8774
 журнал (издание)	das Magazin	magazine	noun	8775
-простираться (распространяться)	erstrecken	extend	verb	8776
+простираться (распространяться)	sich erstrecken	extend	reflexive verb	8776
 мозг	das Hirn	brain	noun	8777
 предыдущий	vorig	previous	adjective	8778
 грязь	der Dreck	dirt	noun	8779
@@ -8796,7 +8796,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 тем временем	derweil	meanwhile	adverb	8795
 производить (создавать)	hervorbringen	produce	verb	8796
 достаточный	hinreichend	sufficient	adjective	8797
-телевидение	das Tv	tv	noun	8798
+телевидение	das TV	TV	noun	8798
 этаж	die Etage	floor	noun	8799
 оснащение (оборудование)	die Ausstattung	equipment	noun	8800
 стимулировать	stimulieren	stimulate	verb	8801
@@ -8881,10 +8881,10 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 прогулка	der Spaziergang	outing	noun	8880
 тренировка	das Training	workout	noun	8881
 представитель (пресс-секретарь)	der Sprecher	spokesperson	noun	8882
-его (притяжательное о мужчине)	sein	his	pronoun	8883
+его (притяжательное о мужчине)	sein	his	determiner	8883
 смотреть (что-либо)	ansehen	watch	verb	8884
 ох (восклицание)	ach	oh	interjection	8885
-посредством чего (относительное наречие)	wobei	whereby	adverb	8886
+причём, при этом (сопутствующее обстоятельство)	wobei	in which	adverb	8886
 туда (указание направления)	hin	there	adverb	8887
 назад (о времени)	her	ago	adverb	8888
 бояться (испытывать страх)	fürchten	fear	verb	8889
@@ -8895,8 +8895,8 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 изготавливать (составлять документ)	erstellen	produce	verb	8894
 оснащать	ausstatten	equip	verb	8895
 парковать (автомобиль)	abstellen	park	verb	8896
-толстый (о теле)	fett	fat	adjective	8897
-получать квалификацию	qualifizieren	qualify	verb	8898
+жирный, толстый (грубо о теле)	fett	fat	adjective	8897
+получать квалификацию	sich qualifizieren	qualify	reflexive verb	8898
 привлекать (внимание)	erregen	attract	verb	8899
 оценивать (выставлять оценку)	werten	rate	verb	8900
 изменять (преобразовывать)	wandeln	change	verb	8901
@@ -8913,7 +8913,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 отправляться (в путь)	losfahren	depart	verb	8912
 звонить (о колоколе)	läuten	ring	verb	8913
 побеждать (противника)	besiegen	defeat	verb	8914
-договариваться (о встрече)	verabreden	arrange	verb	8915
+договариваться (о встрече)	sich verabreden	arrange	reflexive verb	8915
 соединять (связывать)	koppeln	link	verb	8916
 взламывать (раскалывать)	knacken	crack	verb	8917
 приписывать (причину)	zuschreiben	attribute	verb	8918
@@ -8938,26 +8938,26 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 контраст (противоположность)	der Gegensatz	contrast	noun	8937
 размышлять (обдумывать)	nachdenken	reflect	verb	8938
 желание (стремление)	die Lust	desire	noun	8939
-выражать (мнение словами)	äussern	express	verb	8940
-исключительный (без других)	ausschliesslich	exclusive	adjective	8941
+выражать (мнение словами)	äußern	express	verb	8940
+исключительный (без других)	ausschließlich	exclusive	adjective	8941
 понимать (схватывать смысл)	erfassen	grasp	verb	8942
 получаться (работать успешно)	klappen	work	verb	8943
 задерживать (кого-либо)	aufhalten	delay	verb	8944
-тот же самый	selbe	same	pronoun	8945
+тот же самый (с артиклем: der-/die-/dasselbe)	derselbe	same	pronoun	8945
 улаживать (вопрос)	erledigen	settle	verb	8946
 настолько (в такой степени)	derart	so	adverb	8947
 прежде чем	ehe	before	conjunction	8948
-снабжать (обеспечивать)	versehen	provide	verb	8949
-запирать (на замок)	verschliessen	lock	verb	8950
+снабжать чем-либо	mit etwas versehen	provide with	verb phrase	8949
+запирать (на замок)	verschließen	lock	verb	8950
 подход (образ действий)	das Vorgehen	approach	noun	8951
-наклоняться (склоняться)	neigen	lean	verb	8952
+наклоняться (склоняться)	sich neigen	lean	reflexive verb	8952
 мнение (точка зрения)	die Auffassung	opinion	noun	8953
 возглавлять (вести группу)	anführen	lead	verb	8954
 просыпаться (ото сна)	erwachen	wake	verb	8955
 входить (в помещение)	hereinkommen	enter	verb	8956
 бороться (прилагать усилия)	ringen	struggle	verb	8957
 набирать (вес)	zulegen	gain	verb	8958
-отказываться (сделать что-либо)	weigern	refuse	verb	8959
+отказываться (сделать что-либо)	sich weigern	refuse	reflexive verb	8959
 бесплатно	umsonst	free	adverb	8960
 страх (боязнь)	die Furcht	fear	noun	8961
 выставка (показ)	die Schau	show	noun	8962
@@ -8965,11 +8965,11 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 осуществлять (делать действительным)	verwirklichen	realize	verb	8964
 присутствующий (находящийся здесь)	präsent	present	adjective	8965
 защита (оборонительные действия)	die Verteidigung	defence	noun	8966
-нарушать (закон или правило)	verstossen	violate	verb	8967
+нарушать (закон или правило)	verstoßen	violate	verb	8967
 удивлять (вызывать удивление)	verwundern	surprise	verb	8968
 трещина (щель)	der Spalt	crack	noun	8969
 консервная банка	die Dose	can	noun	8970
-ещё (до настоящего момента)	noch	yet	adverb	8971
+ещё (в отрицании: «ещё не»)	noch nicht	not yet	adverb	8971
 город (небольшой населённый пункт)	die Stadt	town	noun	8972
 господин (уважительное обращение)	der Herr	sir	noun	8973
 манера (способ действия)	die Weise	manner	noun	8974
@@ -8994,8 +8994,8 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 схематически излагать (набросать)	skizzieren	outline	verb	8993
 срок полномочий	die Wahlperiode	term	noun	8994
 работник (трудовой ресурс)	die Arbeitskraft	worker	noun	8995
-разрывать (на части)	zerreissen	tear	verb	8996
-букет (цветов)	der Strauss	bunch	noun	8997
+разрывать (на части)	zerreißen	tear	verb	8996
+букет (цветов)	der Strauß	bunch	noun	8997
 давний (многолетний)	langjährig	long-time	adjective	8998
 также (аналогичным образом)	ebenfalls	likewise	adverb	8999
 усиливать (повышать)	erhöhen	heighten	verb	9000
@@ -9162,7 +9162,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 возможно (модальное предположение)	könnte + Infinitiv	might + infinitive	modal verb	9161
 следовало бы (долженствование)	sollte + Infinitiv	ought to + infinitive	modal verb	9162
 немного (небольшое количество)	ein bisschen	a bit	adverbial phrase	9163
-все без исключения (перед существительным)	sämtlich	all	determiner	9164
+все без исключения (перед существительным)	sämtliche	all	determiner	9164
 относительно чего-либо (в отношении)	hinsichtlich	with regard to	preposition	9165
 муниципальный орган власти	die Kommune	local authority	noun	9166
 земельное правительство (в федеральной земле)	die Landesregierung	state government	noun	9167
@@ -9199,7 +9199,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 никакой вообще (полное отсутствие)	keinerlei	no ... whatsoever	determiner	9198
 проходить мимо	vorübergehen	pass by	verb	9199
 быть в состоянии что-либо сделать (книжн.)	vermögen	be able to	verb	9200
-насколько мне известно	soviel ich weiß	as far as I know	conjunction phrase	9201
+насколько мне известно	so viel ich weiß	as far as I know	conjunction phrase	9201
 вследствие чего-либо	infolge + Genitiv	as a result of	preposition	9202
 поднимать тему для обсуждения	aufgreifen	take up (a topic)	verb	9203
 доводить план до конца	durchziehen	carry a plan through	verb	9204
@@ -9236,7 +9236,7 @@ DVD, цифровой видеодиск	die DVD	DVD	noun	6136
 отдельное стойло для лошади	die Box (в конюшне)	stall (for a horse)	noun	9235
 быть официально вынесенным (о решении суда)	ergehen (о решении)	be issued (of a ruling)	verb phrase	9236
 только что (совсем недавно)	gerade (только что)	just (a moment ago)	adverb	9237
-недавний (произошедший недавно)	rezent	recent	adjective	9238
+недавний (последний по времени)	jüngste	recent	adjective	9238
 новаторский, новый и оригинальный (об идее или подходе)	innovativ	novel	adjective	9239
 раздеваться, снимать с себя одежду	sich ausziehen	strip	verb	9240
 близкий, расположенный недалеко (о расстоянии)	nahe	close	adjective	9241

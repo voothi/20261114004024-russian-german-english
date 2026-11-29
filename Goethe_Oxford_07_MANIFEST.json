@@ -1,9 +1,9 @@
 {
-  "zid": "20261114004024",
-  "release_type": "STUDY_VIEW_MOBILE_ROW_FRAME_AND_SPEAKER_FIX",
-  "parent_release": "20261114003041",
-  "change_summary": "Учебный HTML: исправлена единая рамка текущей строки на телефоне (не отдельные обводки RU/DE/EN); кнопки звука заменены на 🔊 в списке и карточках. Данные STUDY, STATUS, SOURCE_TRACE и три исходных HTML не менялись.",
-  "current_stage": "C_OPEN_PER_SENSE_LEXICAL_AUDIT",
+  "zid": "20261129183609",
+  "release_type": "STAGE1_SEMANTIC_GRAMMAR_ORTHOGRAPHY_FIXES",
+  "parent_release": "20261114004024",
+  "change_summary": "Этап 1: применено 44 смысловых, грамматических и орфографических исправлений (восстановление sich, стандарт Hochdeutsch ß, исправление die VWL / das TV, точечные смысловые правки); 3 спорные записи (#314, #8971, #9238) переведены в REVIEW. 03_VIEW.html синхронизирован с TSV.",
+  "current_stage": "REMEDIATION_STAGE_1_COMPLETE_STAGE_2_5_OPEN",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -63,8 +63,9 @@
       "OXFORD": 43
     },
     "statuses": {
-      "AI_OK": 9269,
-      "WIKTIONARY_VERIFIED": 8
+      "AI_OK": 9266,
+      "WIKTIONARY_VERIFIED": 8,
+      "REVIEW": 3
     },
     "original_source_rows": 10009,
     "not_headword_pos_match": {
@@ -79,87 +80,59 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261114004024_Goethe_Oxford_01_INTENT.md",
+      "path": "20261129183609_Goethe_Oxford_01_INTENT.md",
       "role": "normative_intent",
-      "bytes": 92017,
-      "sha256": "0a42e04295d286c6316e8673f42cda6629ea40d4759b73d580db7413b367c987"
+      "bytes": 94367,
+      "sha256": "8e8af3092519d946fcda5c7f66e15f25a165cc72e9d98ed1f2a7f6922189039d"
     },
     {
       "order": 2,
-      "path": "20261114004024_Goethe_Oxford_02_STUDY.tsv",
+      "path": "20261129183609_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
-      "bytes": 782998,
-      "sha256": "9c99eb3cc8d1e19f22664cb14da299ea05dc48196b3d5b1bc4a8c57574329388"
+      "bytes": 783748,
+      "sha256": "e86f626b0c6ea7d394ec67603802f8cac65856ef6b6d00cd14c340d6837c74ec"
     },
     {
       "order": 3,
-      "path": "20261114004024_Goethe_Oxford_03_VIEW.html",
+      "path": "20261129183609_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
-      "bytes": 1516556,
-      "sha256": "6bb7e5dd4b8dde7aa0213f87913c49b276dfa8201c8ee12e82d9b70845ba864b"
+      "bytes": 1525951,
+      "sha256": "6e4dff803c2ba2bb0b1d0b4c288d8db4306c5c6ca173b71c21f9af4dad58902b"
     },
     {
       "order": 4,
-      "path": "20261114004024_Goethe_Oxford_04_STATUS.tsv",
+      "path": "20261129183609_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
-      "bytes": 204089,
-      "sha256": "2fb29ccb58f348e3181663a0e4a9297e19bb6b0b5053526dd12b62b85e4e80e9"
+      "bytes": 212734,
+      "sha256": "3929be9a520b971764850965f8ec97af1b9ed49089d2a6165b55f1da35b012f2"
     },
     {
       "order": 5,
-      "path": "20261114004024_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "path": "20261129183609_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
-      "bytes": 4210038,
-      "sha256": "2e8f3b283fe62cef09db05431a78fb6731885225a345d59a16d03323d5f7bb4f"
+      "bytes": 4213580,
+      "sha256": "c9274c28d09a2781ec6c2f0b43d0c8250575f46fb18a948aae2b57699f706682"
     },
     {
       "order": 6,
-      "path": "20261114004024_Goethe_Oxford_06_QA_REPORT.json",
+      "path": "20261129183609_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 13980,
-      "sha256": "ebf34561bb915219f82a7987860807e74f08f47982d03c588e5697c7a0b17af1"
+      "bytes": 15375,
+      "sha256": "4e54b3e89e9fc0f6c198078ec2f369d344e98a2de19fd15e41a142da7e1afd96"
     },
     {
       "order": 7,
-      "path": "20261114004024_Goethe_Oxford_07_MANIFEST.json",
+      "path": "20261129183609_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
     },
     {
       "order": 8,
-      "path": "audit/20261114004024_Goethe_Oxford_08_SOURCE_COVERAGE.tsv",
-      "role": "coverage_register",
-      "bytes": 4279756,
-      "sha256": "14bd4dbcbcee04cbaf4e75fe5b36e0900357ebeaccdeadaf430d95b27850e2b7"
-    },
-    {
-      "order": 9,
-      "path": "audit/20261114004024_Goethe_Oxford_09_COVERAGE_NOTE.md",
-      "role": "coverage_note",
-      "bytes": 11655,
-      "sha256": "5c010cd69752c9d90a09c8346a3b910bd1db6468c2875d87cc93c51eb31f157e"
-    },
-    {
-      "order": 10,
-      "path": "sources/20261114004024_Goethe_Oxford_10_SOURCE_GOETHE_5000.html",
-      "role": "source_goethe",
-      "bytes": 1168984,
-      "sha256": "771026d1a46f4caff98568a237b11de5a38995836c1e964067b546bfb4c31853"
-    },
-    {
-      "order": 11,
-      "path": "sources/20261114004024_Goethe_Oxford_11_SOURCE_OXFORD_3000.html",
-      "role": "source_oxford_3000",
-      "bytes": 512836,
-      "sha256": "d06984731fd0fcb83bcf530176564d957c497f78ec57fc919491d6f997a060c7"
-    },
-    {
-      "order": 12,
-      "path": "sources/20261114004024_Goethe_Oxford_12_SOURCE_OXFORD_5000_EXPANDED.html",
-      "role": "source_oxford_2000",
-      "bytes": 347795,
-      "sha256": "a922eba1f82446434087a071fbb45791cf1d30b7e13e5f739c305a917c668ece"
+      "path": "20261129183609_Goethe_Oxford_STAGE1_CHANGES.tsv",
+      "role": "stage1_changelog",
+      "bytes": 17343,
+      "sha256": "c85bc46b7576bba87cb69aec783d53adddc428688f368f4f2b19d8017ea4d41a"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -183,6 +156,7 @@
     "20261113191516: source Goethe #01680 resolved from same-project raw frequency TSV; original HTML unchanged. The absence of remaining identity defects is NOT completion of full 10009-sense semantic audit.",
     "20261113191516: all 10009 source rows have 9987 explicit study links or 22 documented inflection/base links; coarse lemma/POS mismatch 190 remains. No new Wiktionary three-source verifications.",
     "20261113211232: view-only release, original data and incomplete semantic QA unchanged.",
-    "20261114004024: IPA is machine-generated approximated pronunciation (eSpeak), not checked against Wiktionary. Semantic audit unchanged."
+    "20261114004024: IPA is machine-generated approximated pronunciation (eSpeak), not checked against Wiktionary. Semantic audit unchanged.",
+    "20261129183609: Stage 1 fixes applied (44 rows); audit/ and sources/ snapshots from 20261114004024 not included because they were not attached to this run."
   ]
 }

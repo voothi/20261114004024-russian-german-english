@@ -1,9 +1,9 @@
 {
-  "zid": "20261114004024",
-  "parent_working_release": "20261114003041",
+  "zid": "20261129183609",
+  "parent_working_release": "20261114004024",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STUDY_VIEW_MOBILE_ROW_FRAME_AND_SPEAKER_FIX",
-  "stage": "C_OPEN_REMAINDER_AND_PER_SENSE_VALIDATION",
+  "kind": "STAGE1_SEMANTIC_GRAMMAR_ORTHOGRAPHY_FIXES",
+  "stage": "REMEDIATION_STAGE_1_COMPLETE_STAGE_2_5_OPEN",
   "study_rows_before": 9277,
   "study_rows_after": 9277,
   "added_editorially_reviewed_study_rows": 0,
@@ -12,8 +12,9 @@
   "historical_source_ids_preserved": 8349,
   "source_trace_rows_after": 9365,
   "status_counts": {
-    "AI_OK": 9269,
-    "WIKTIONARY_VERIFIED": 8
+    "AI_OK": 9266,
+    "WIKTIONARY_VERIFIED": 8,
+    "REVIEW": 3
   },
   "original_source_rows": 10009,
   "source_rows_by_group": {
@@ -142,7 +143,8 @@
     "[20261113191516] Global technical integrity validation completed: every one of 10 009 source entries now links to a valid STUDY rank, or is one of the 22 inflection/form entries with a documented valid base rank. This proves references, not complete semantic equivalence.",
     "[20261113191516] Coarse lemma/POS mismatches: Goethe 147, Oxford 43 (total 190); still not full source-sense audit. The earlier statuses AI_OK are not upgraded to verified via this technical scan.",
     "[20261113211232] Only offline learning VIEW redesigned; no lexical or verification edits, full semantic QA remains open.",
-    "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA."
+    "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA.",
+    "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive."
   ],
   "checks": {
     "five_study_cols": true,
@@ -159,10 +161,11 @@
     "legacy_verified_count_preserved": true,
     "linked_existing_ranks_checked": true,
     "new_source_record_provenance_checked": true,
-    "all_previous_study_rows_unchanged": true,
-    "all_previous_trace_rows_unchanged": true,
-    "all_previous_status_rows_unchanged": true,
-    "source_html_byte_identical_to_previous": true
+    "all_previous_study_rows_unchanged": false,
+    "all_previous_trace_rows_unchanged": false,
+    "all_previous_status_rows_unchanged": false,
+    "source_html_byte_identical_to_previous": true,
+    "ranks_continuous_1_to_9277": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -179,5 +182,25 @@
   "targeted_source_rows_confirmed_narrow_sense_this_release": 0,
   "targeted_source_rows_partially_reviewed_still_open_this_release": 0,
   "pending_source_sense_check_before": 0,
-  "pending_source_sense_check_after": 0
+  "pending_source_sense_check_after": 0,
+  "stage1_edited_rows": 44,
+  "stage1_category_breakdown": {
+    "Возвратность (sich)": 13,
+    "Орфография (ß vs ss)": 8,
+    "Грамматика / форма": 3,
+    "Грамматика / род": 2,
+    "Семантика / неточный перевод": 2,
+    "Орфография / аббревиатура": 2,
+    "POS": 2,
+    "Управление глагола": 2,
+    "Семантика / уточнение": 2,
+    "Семантика / смешение глаголов": 1,
+    "Грамматика / наклонение": 1,
+    "Грамматика / число": 1,
+    "Синтаксис / спорный эквивалент": 1,
+    "Регистр / уточнение": 1,
+    "Семантика / спорный эквивалент": 1,
+    "Орфография (Rechtschreibung)": 1,
+    "Терминология / спорный эквивалент": 1
+  }
 }

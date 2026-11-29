@@ -172,7 +172,7 @@ S07272-v135-02	AI_OK
 S01661	AI_OK	
 S06514	AI_OK	
 S00061	AI_OK	
-S00062	AI_OK	
+S00062	AI_OK	[20261129183609] selbst не имеет рода/лица; уточнено до «он сам / er selbst» для точного соответствия himself (как #4129 ich selbst, #4199 sie selbst).
 S01647-v135-01	AI_OK	
 S00409-v135-01	AI_OK	
 S00409-v135-02	AI_OK	
@@ -244,7 +244,7 @@ S00089	AI_OK
 S07941	AI_OK	
 S00090	AI_OK	
 S01793-v135-01	AI_OK	
-S00091	AI_OK	
+S00091	AI_OK	[20261129183609] Русское «далеко» — наречие, а не прилагательное («далёкий» уже на #1145).
 S01700	AI_OK	
 S01559	AI_OK	
 S00092	AI_OK	
@@ -312,7 +312,7 @@ S06655-v135-01	AI_OK
 S06655-v135-02	AI_OK	
 S00126	AI_OK	
 S01945	AI_OK	
-S00133	AI_OK	
+S00133	REVIEW	[20261129183609] obwohl вводит полное придаточное с глаголом, а albeit используется без финитного глагола. Предложено wenngleich; переведено в REVIEW для сверки наличия wenngleich в Goethe 5000 (obwohl сохранён на #8329/#8330).
 S00128	AI_OK	
 S08263	AI_OK	
 S05290	AI_OK	
@@ -2487,7 +2487,7 @@ S07732-v138-01	AI_OK
 S07732-v138-02	AI_OK	
 S08384-v138-01	AI_OK	
 S02276	AI_OK	
-S03973	AI_OK	
+S03973	AI_OK	[20261129183609] Для возвратного значения «обмениваться мнениями/сведениями» требуется возвратная форма sich austauschen (указана в source_de).
 S04310-v138-01	AI_OK	
 S01273-v138-01	AI_OK	
 S01985-v138-01	AI_OK	
@@ -8260,9 +8260,9 @@ S07993	AI_OK
 S08548-v139-01	AI_OK	
 S09312	AI_OK	
 S09270	AI_OK	
-C-GOETHE-00024	AI_OK	Этап В: GOETHE:00024; смысл: Указание на близкий предмет или факт; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
+C-GOETHE-00024	AI_OK	Этап В: GOETHE:00024; смысл: Указание на близкий предмет или факт; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary. | [20261129183609] dies — неизменяемая форма среднего рода («это»), а не мужского («этот» = dieser на #34).
 C-GOETHE-00036	AI_OK	Этап В: GOETHE:00036; смысл: Полный объём, без исключений; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
-C-GOETHE-00059	AI_OK	Этап В: GOETHE:00059; смысл: Другое лицо или предмет; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
+C-GOETHE-00059	AI_OK	Этап В: GOETHE:00059; смысл: Другое лицо или предмет; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary. | [20261129183609] andere без артикля — форма множественного числа («другие»), а не ед. ч. «другой».
 C-GOETHE-00061	AI_OK	Этап В: GOETHE:00061; смысл: Действие произошло раньше ожидаемого момента; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-GOETHE-00139	AI_OK	Этап В: GOETHE:00139; смысл: Указание на удалённое место; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-GOETHE-00191	AI_OK	Этап В: GOETHE:00191; смысл: Давать кому-либо или чему-либо название; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
@@ -8324,7 +8324,7 @@ C-GOETHE-04506	AI_OK	Этап В: GOETHE:04506; смысл: Отходы, выб
 C-GOETHE-04861	AI_OK	Этап В: GOETHE:04861; смысл: Переставать держать обиду; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_3000-00023	AI_OK	Этап В: OXFORD_3000:00023; смысл: Предлог местонахождения у указанной точки; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_3000-00027	AI_OK	Этап В: OXFORD_3000:00027; смысл: Необходимость, обязанность; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
-C-OXFORD_3000-00078	AI_OK	Этап В: OXFORD_3000:00078; смысл: Совет или мягкая обязанность; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
+C-OXFORD_3000-00078	AI_OK	Этап В: OXFORD_3000:00078; смысл: Совет или мягкая обязанность; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary. | [20261129183609] Для совета «следовало бы» (should) нужен Konjunktiv II (sollte), а не индикатив sollen (сохранён на #85, #130).
 C-OXFORD_3000-00110	AI_OK	Этап В: OXFORD_3000:00110; смысл: Пространственное положение на поверхности; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_3000-00174	AI_OK	Этап В: OXFORD_3000:00174; смысл: Высокая частота действия; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_3000-00184	AI_OK	Этап В: OXFORD_3000:00184; смысл: Уступительное противопоставление; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
@@ -8441,7 +8441,7 @@ C-OXFORD_2000-00914	AI_OK	Этап В: OXFORD_2000:00914; смысл: Выдел
 C-OXFORD_2000-00916	AI_OK	Этап В: OXFORD_2000:00916; смысл: Немедленно, без задержки; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_2000-00936	AI_OK	Этап В: OXFORD_2000:00936; смысл: Единица массы; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_2000-00950	AI_OK	Этап В: OXFORD_2000:00950; смысл: Создавая видимость реальности; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
-C-OXFORD_2000-00998	AI_OK	Этап В: OXFORD_2000:00998; смысл: Обладающий удачей; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
+C-OXFORD_2000-00998	AI_OK	Этап В: OXFORD_2000:00998; смысл: Обладающий удачей; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary. | [20261129183609] glücklich совпадает с fortunate в значении «удачный/благоприятный» (ein glücklicher Zufall), но не «везучий/удачливый» о человеке.
 C-OXFORD_2000-01015	AI_OK	Этап В: OXFORD_2000:01015; смысл: Наличие необходимых возможностей; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_2000-01031	AI_OK	Этап В: OXFORD_2000:01031; смысл: Место заключения под стражей; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
 C-OXFORD_2000-01056	AI_OK	Этап В: OXFORD_2000:01056; смысл: Очень строгий или тяжёлый; RU→DE→EN редакционно сопоставлены, без внешней проверки Wiktionary.
@@ -8490,7 +8490,7 @@ C-GOETHE-00040	AI_OK
 C-GOETHE-00044	AI_OK	
 C-GOETHE-00046	AI_OK	
 C-GOETHE-00083	AI_OK	
-C-GOETHE-00122	AI_OK	
+C-GOETHE-00122	AI_OK	[20261129183609] Несклоняемое welch употребляется только в восклицаниях; вопросительная начальная форма — welcher (лемма Goethe: welch).
 C-GOETHE-00123	AI_OK	
 C-GOETHE-00228	AI_OK	
 C-GOETHE-00299	AI_OK	
@@ -8499,7 +8499,7 @@ C-GOETHE-00460	AI_OK
 C-GOETHE-00491	AI_OK	
 C-GOETHE-00530	AI_OK	
 C-GOETHE-00557	AI_OK	
-C-GOETHE-00561	AI_OK	
+C-GOETHE-00561	AI_OK	[20261129183609] bewegen без sich переходный («двигать»); для «двигаться» обязательно sich bewegen (на Этапе 2 сверить дубль с #741).
 C-GOETHE-00566	AI_OK	
 C-GOETHE-00591	AI_OK	
 C-GOETHE-00599	AI_OK	
@@ -8509,13 +8509,13 @@ C-GOETHE-00627	AI_OK
 C-GOETHE-00630	AI_OK	
 C-GOETHE-00684	AI_OK	
 C-GOETHE-00729	AI_OK	
-C-GOETHE-00731	AI_OK	
+C-GOETHE-00731	AI_OK	[20261129183609] beteiligen без sich переходный («вовлекать кого-либо»); для «участвовать» обязательно sich beteiligen.
 C-GOETHE-00793	AI_OK	
 C-GOETHE-00809	AI_OK	
 C-GOETHE-00875	AI_OK	
 C-GOETHE-00879	AI_OK	
 C-GOETHE-00952	AI_OK	
-C-GOETHE-00962	AI_OK	
+C-GOETHE-00962	AI_OK	[20261129183609] Без управления auf etwas глагол eingehen означает «поступать (о почте)» или «погибать»; «затрагивать тему» — строго auf etwas eingehen (сверить с #1236 на Этапе 2).
 C-GOETHE-01021	AI_OK	
 C-GOETHE-01084	AI_OK	
 C-GOETHE-01089	AI_OK	
@@ -8564,7 +8564,7 @@ C-GOETHE-01984	AI_OK
 C-GOETHE-02017	AI_OK	
 C-GOETHE-02081	AI_OK	
 C-GOETHE-02106	AI_OK	
-C-GOETHE-02111	AI_OK	
+C-GOETHE-02111	AI_OK	[20261129183609] zurückziehen без sich переходный («отзывать»); для «отступать, уходить» обязательно sich zurückziehen.
 C-GOETHE-02113	AI_OK	
 C-GOETHE-02115	AI_OK	
 C-GOETHE-02142	AI_OK	
@@ -8588,13 +8588,13 @@ C-GOETHE-02522	AI_OK
 C-GOETHE-02529	AI_OK	
 C-GOETHE-02551	AI_OK	
 C-GOETHE-02567	AI_OK	
-C-GOETHE-02571	AI_OK	
+C-GOETHE-02571	AI_OK	[20261129183609] ausbreiten без sich переходный («расстилать/расправлять»); для «распространяться» обязательно sich ausbreiten (сверить с #2655 на Этапе 2).
 C-GOETHE-02579	AI_OK	
 C-GOETHE-02626	AI_OK	
 C-GOETHE-02671	AI_OK	
 C-GOETHE-02676	AI_OK	
-C-GOETHE-02700	AI_OK	
-C-GOETHE-02714	AI_OK	
+C-GOETHE-02700	AI_OK	[20261129183609] Для действия «прислоняться» требуется возвратная форма sich lehnen (без sich — переходный «прислонять» или статичное «быть прислонённым»).
+C-GOETHE-02714	AI_OK	[20261129183609] nähern без sich переходный («приближать»); для «приближаться» обязательно sich nähern.
 C-GOETHE-02735	AI_OK	
 C-GOETHE-02771	AI_OK	
 C-GOETHE-02776	AI_OK	
@@ -8626,7 +8626,7 @@ C-OXFORD_3000-01531	AI_OK
 C-OXFORD_3000-01592	AI_OK	
 C-OXFORD_3000-01660	AI_OK	
 C-OXFORD_3000-01678	AI_OK	
-C-OXFORD_3000-01716	AI_OK	
+C-OXFORD_3000-01716	AI_OK	[20261129183609] hören означает «слышать» (hear); для «слушать» (listen) правильно zuhören (сверить дубль с #8543 на Этапе 2).
 C-OXFORD_3000-01774	AI_OK	
 C-OXFORD_3000-01816	AI_OK	
 C-OXFORD_3000-01959	AI_OK	
@@ -8642,7 +8642,7 @@ C-OXFORD_2000-00561	AI_OK
 C-OXFORD_2000-01062	AI_OK	
 C-OXFORD_2000-01219	AI_OK	
 C-GOETHE-00052	AI_OK	
-C-GOETHE-00284	AI_OK	
+C-GOETHE-00284	AI_OK	[20261129183609] Уточнена русская формулировка для родительного падежа жен. рода и мн. числа (deren).
 C-GOETHE-00345	AI_OK	
 C-GOETHE-01081	AI_OK	
 C-GOETHE-01144	AI_OK	
@@ -8659,7 +8659,7 @@ C-GOETHE-01409	AI_OK
 C-GOETHE-01413	AI_OK	
 C-GOETHE-01429	AI_OK	
 C-GOETHE-01438	AI_OK	
-C-GOETHE-01534	AI_OK	
+C-GOETHE-01534	AI_OK	[20261129183609] Аббревиатура Volkswirtschaftslehre пишется прописными: die VWL (вместо die Vwl).
 C-GOETHE-01550	AI_OK	
 C-GOETHE-01632	AI_OK	
 C-GOETHE-01644	AI_OK	
@@ -8692,7 +8692,7 @@ C-GOETHE-03067	AI_OK
 C-GOETHE-03069	AI_OK	
 C-GOETHE-03078	AI_OK	
 C-GOETHE-03088	AI_OK	
-C-GOETHE-03098	AI_OK	
+C-GOETHE-03098	AI_OK	[20261129183609] Швейцарское написание grüssen заменено на стандартное Hochdeutsch: grüßen.
 C-GOETHE-03102	AI_OK	
 C-GOETHE-03133	AI_OK	
 C-GOETHE-03137	AI_OK	
@@ -8738,7 +8738,7 @@ C-GOETHE-03720	AI_OK
 C-GOETHE-03727	AI_OK	
 C-GOETHE-03730	AI_OK	
 C-GOETHE-03769	AI_OK	
-C-GOETHE-03782	AI_OK	
+C-GOETHE-03782	AI_OK	[20261129183609] heranziehen означает «привлекать (специалиста/источник)», а не «советоваться»; уточнённый русский якорь точно связывает heranziehen и consult.
 C-GOETHE-03788	AI_OK	
 C-GOETHE-03806	AI_OK	
 C-GOETHE-03811	AI_OK	
@@ -8764,17 +8764,17 @@ C-GOETHE-04106	AI_OK
 C-GOETHE-04110	AI_OK	
 C-GOETHE-04114	AI_OK	
 C-GOETHE-04134	AI_OK	
-C-GOETHE-04158	AI_OK	
+C-GOETHE-04158	AI_OK	[20261129183609] spezialisieren без sich переходный («специализировать что-либо»); для «специализироваться» обязательно sich spezialisieren.
 C-GOETHE-04172	AI_OK	
 C-GOETHE-04187	AI_OK	
-C-GOETHE-04196	AI_OK	
+C-GOETHE-04196	AI_OK	[20261129183609] Швейцарское написание einschliessen заменено на стандартное Hochdeutsch: einschließen.
 C-GOETHE-04210	AI_OK	
 C-GOETHE-04214	AI_OK	
 C-GOETHE-04221	AI_OK	
 C-GOETHE-04233	AI_OK	
 C-GOETHE-04237	AI_OK	
 C-GOETHE-04247	AI_OK	
-C-GOETHE-04260	AI_OK	
+C-GOETHE-04260	AI_OK	[20261129183609] Глагол erstrecken в немецком употребляется исключительно с возвратным sich (sich erstrecken).
 C-GOETHE-04265	AI_OK	
 C-GOETHE-04270	AI_OK	
 C-GOETHE-04309	AI_OK	
@@ -8796,7 +8796,7 @@ C-GOETHE-04525	AI_OK
 C-GOETHE-04542	AI_OK	
 C-GOETHE-04562	AI_OK	
 C-GOETHE-04563	AI_OK	
-C-GOETHE-04568	AI_OK	
+C-GOETHE-04568	AI_OK	[20261129183609] Исправлен регистр аббревиатуры: das TV | TV (вместо das Tv | tv).
 C-GOETHE-04571	AI_OK	
 C-GOETHE-04590	AI_OK	
 C-GOETHE-04628	AI_OK	
@@ -8881,10 +8881,10 @@ C-OXFORD_2000-01929	AI_OK
 C-OXFORD_2000-01966	AI_OK	
 C-OXFORD_2000-01968	AI_OK	
 C-OXFORD_2000-01983	AI_OK	
-C-GOETHE-00030	AI_OK	
+C-GOETHE-00030	AI_OK	[20261129183609] sein перед существительным — притяжательное определение (determiner), а не самостоятельное местоимение (seiner); сверить с #15 на Этапе 2.
 C-GOETHE-00507	AI_OK	
 C-GOETHE-00587	AI_OK	
-C-GOETHE-00608	AI_OK	
+C-GOETHE-00608	AI_OK	[20261129183609] wobei означает «причём/при этом», а не «посредством чего» (whereby = wodurch, уже на #402, #4448, #4920).
 C-GOETHE-00712	AI_OK	
 C-GOETHE-01083	AI_OK	
 C-GOETHE-01420	AI_OK	
@@ -8895,8 +8895,8 @@ C-GOETHE-02002	AI_OK
 C-GOETHE-02389	AI_OK	
 C-GOETHE-03103	AI_OK	
 C-GOETHE-03304	AI_OK	
-C-GOETHE-03306	AI_OK	
-C-GOETHE-03339	AI_OK	
+C-GOETHE-03306	AI_OK	[20261129183609] Немецкое fett по отношению к человеку имеет грубо-оценочный оттенок («жирный»), в отличие от нейтрального dick (#1828).
+C-GOETHE-03339	AI_OK	[20261129183609] qualifizieren без sich переходный («обучать/квалифицировать кого-либо»); для «получать квалификацию» нужно sich qualifizieren.
 C-GOETHE-03592	AI_OK	
 C-GOETHE-03639	AI_OK	
 C-GOETHE-03700	AI_OK	
@@ -8913,7 +8913,7 @@ C-GOETHE-04442	AI_OK
 C-GOETHE-04468	AI_OK	
 C-GOETHE-04517	AI_OK	
 C-GOETHE-04540	AI_OK	
-C-GOETHE-04580	AI_OK	
+C-GOETHE-04580	AI_OK	[20261129183609] Для значения «договариваться о встрече» требуется возвратная форма sich verabreden (сверить с #2672 на Этапе 2).
 C-GOETHE-04604	AI_OK	
 C-GOETHE-04657	AI_OK	
 C-GOETHE-04678	AI_OK	
@@ -8938,26 +8938,26 @@ C-GOETHE-01139	AI_OK
 C-GOETHE-01161	AI_OK	
 C-GOETHE-01173	AI_OK	
 C-GOETHE-01407	AI_OK	
-C-GOETHE-01425	AI_OK	
-C-GOETHE-01485	AI_OK	
+C-GOETHE-01425	AI_OK	[20261129183609] Швейцарское написание äussern заменено на стандартное Hochdeutsch: äußern.
+C-GOETHE-01485	AI_OK	[20261129183609] Швейцарское написание ausschliesslich заменено на стандартное Hochdeutsch: ausschließlich.
 C-GOETHE-01672	AI_OK	
 C-GOETHE-02022	AI_OK	
 C-GOETHE-02132	AI_OK	
-C-GOETHE-02280	AI_OK	
+C-GOETHE-02280	AI_OK	[20261129183609] Форма selbe не употребляется самостоятельно без артикля; исправлено на derselbe (исходная лемма Goethe: selbe; сверить с #141/#400 на Этапе 2).
 C-GOETHE-02333	AI_OK	
 C-GOETHE-02663	AI_OK	
 C-GOETHE-02718	AI_OK	
-C-GOETHE-02760	AI_OK	
-C-GOETHE-02885	AI_OK	
+C-GOETHE-02760	AI_OK	[20261129183609] В значении «снабжать» глагол требует управления mit etwas versehen (без управления путается с sich versehen «ошибиться»; сверить с #5626 на Этапе 2).
+C-GOETHE-02885	AI_OK	[20261129183609] Швейцарское написание verschliessen заменено на стандартное Hochdeutsch: verschließen.
 C-GOETHE-02937	AI_OK	
-C-GOETHE-02997	AI_OK	
+C-GOETHE-02997	AI_OK	[20261129183609] Для физического «наклоняться» требуется возвратная форма sich neigen (без sich — переходное «наклонять» или neigen zu).
 C-GOETHE-03032	AI_OK	
 C-GOETHE-03059	AI_OK	
 C-GOETHE-03532	AI_OK	
 C-GOETHE-03546	AI_OK	
 C-GOETHE-03703	AI_OK	
 C-GOETHE-03839	AI_OK	
-C-GOETHE-03858	AI_OK	
+C-GOETHE-03858	AI_OK	[20261129183609] Глагола weigern без sich в современном немецком нет; обязательно sich weigern (сверить дубль с #2032 на Этапе 2).
 C-GOETHE-04046	AI_OK	
 C-GOETHE-04339	AI_OK	
 C-GOETHE-04346	AI_OK	
@@ -8965,11 +8965,11 @@ C-GOETHE-04388	AI_OK
 C-GOETHE-04522	AI_OK	
 C-GOETHE-04626	AI_OK	
 C-GOETHE-04770	AI_OK	
-C-GOETHE-04841	AI_OK	
+C-GOETHE-04841	AI_OK	[20261129183609] Швейцарское написание verstossen заменено на стандартное Hochdeutsch: verstoßen.
 C-GOETHE-04888	AI_OK	
 C-GOETHE-04985	AI_OK	
 C-OXFORD_3000-00035	AI_OK	
-C-OXFORD_3000-00197	AI_OK	
+C-OXFORD_3000-00197	REVIEW	[20261129183609] Одиночное noch = still, а не yet; переведено в REVIEW, т. к. прямое однословное соответствие для yet в немецком зависит от конструкции (noch nicht / schon?).
 C-OXFORD_3000-00483	AI_OK	
 C-OXFORD_3000-00503	AI_OK	
 C-OXFORD_3000-00555	AI_OK	
@@ -8994,8 +8994,8 @@ C-GOETHE-03505	AI_OK
 C-GOETHE-03511	AI_OK	
 C-GOETHE-03802	AI_OK	
 C-GOETHE-04304	AI_OK	
-C-GOETHE-04336	AI_OK	
-C-GOETHE-04767	AI_OK	
+C-GOETHE-04336	AI_OK	[20261129183609] Швейцарское написание zerreissen заменено на стандартное Hochdeutsch: zerreißen.
+C-GOETHE-04767	AI_OK	[20261129183609] Швейцарское написание der Strauss заменено на стандартное Hochdeutsch: der Strauß.
 C-OXFORD_2000-00005	AI_OK	
 C-OXFORD_2000-00266	AI_OK	
 C-OXFORD_2000-01959	AI_OK	
@@ -9162,7 +9162,7 @@ C-GOETHE-00946	AI_OK
 C-OXFORD_3000-00139	AI_OK	
 C-OXFORD_3000-01076	AI_OK	
 C-OXFORD_3000-01124	AI_OK	
-C-GOETHE-01764	AI_OK	
+C-GOETHE-01764	AI_OK	[20261129183609] Перед существительным sämtlich не употребляется без окончания; нормативная форма мн. ч. — sämtliche.
 C-GOETHE-02234	AI_OK	
 C-GOETHE-02265	AI_OK	
 C-GOETHE-03429	AI_OK	
@@ -9199,7 +9199,7 @@ C-GOETHE-02806	AI_OK
 C-GOETHE-03004	AI_OK	
 C-GOETHE-03077	AI_OK	
 C-GOETHE-03207	AI_OK	
-C-GOETHE-03374	AI_OK	
+C-GOETHE-03374	AI_OK	[20261129183609] По нормам современной немецкой орфографии пишется раздельно: so viel ich weiß (вместо soviel ich weiß).
 C-GOETHE-03380	AI_OK	
 C-GOETHE-03935	AI_OK	
 C-GOETHE-03975	AI_OK	
@@ -9236,7 +9236,7 @@ C-GOETHE-04400-AUDIO	AI_OK
 C-GOETHE-04400-STALL	AI_OK	
 C-GOETHE-04838	AI_OK	
 C-OXFORD_3000-00126	AI_OK	
-C-OXFORD_3000-00687	AI_OK	
+C-OXFORD_3000-00687	REVIEW	[20261129183609] rezent — узкий биол./геол. термин («ныне живущий», ант. fossil), не общеупотребительное «недавний». Предложено jüngste (внутри Goethe: jüngst, напр. jüngste Ereignisse); переведено в REVIEW для подтверждения.
 C-OXFORD_2000-00104-ADJ	AI_OK	
 C-OXFORD_2000-00790-VERB	AI_OK	
 C-OXFORD_3000-00436-ADJ	AI_OK	
