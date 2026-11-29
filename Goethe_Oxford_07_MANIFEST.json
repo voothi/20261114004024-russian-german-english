@@ -1,9 +1,9 @@
 {
-  "zid": "20261129194700",
-  "release_type": "STAGE2_DEDUPLICATION_WITH_FULL_TRACE",
-  "parent_release": "20261129183609",
-  "change_summary": "Этап 2: объединено 147 однозначных смысловых дублей (97 точных, 8 нормализованных, 42 пар «фраза-обёртка ↔ чистая лемма»). Активных строк: 9 277 → 9130; все 9 365 ID сохранены в SOURCE_TRACE с MERGED_PUBLIC_DUPLICATE и alias_of. 03_VIEW.html синхронизирован (DATA, IPA_DE, IPA_EN).",
-  "current_stage": "REMEDIATION_STAGE_2_COMPLETE_STAGE_3_5_OPEN",
+  "zid": "20261129202700",
+  "release_type": "STAGE3_FREQUENCY_RERANK_AND_TOP1000_REGISTER_ALIGNMENT",
+  "parent_release": "20261129194700",
+  "change_summary": "Этап 3: все 961 строка этапа В интегрированы в частотный порядок по исходным рангам Goethe/Oxford (в топ-1000 вошло 82 базовых слов, 9 омонимов защищены, 9 базовых синонимов скорректированы); 26 книжных/узких записей понижены из топ-1000. 02_STUDY, 04_STATUS, 05_SOURCE_TRACE и 03_VIEW.html (DATA, IPA_DE, IPA_EN) синхронизированы.",
+  "current_stage": "REMEDIATION_STAGE_3_COMPLETE_STAGE_4_5_OPEN",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -80,59 +80,59 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261129194700_Goethe_Oxford_01_INTENT.md",
+      "path": "20261129202700_Goethe_Oxford_01_INTENT.md",
       "role": "normative_intent",
-      "bytes": 97214,
-      "sha256": "bc4c5d8d56ed891811b475d0ab3fe4b5789a694a0fad395cfd5856e18c6b44e0"
+      "bytes": 100648,
+      "sha256": "aa534cc7ea3fbede9dd65bd0a92a58613342630fac5d24836dce5aa7db833b7d"
     },
     {
       "order": 2,
-      "path": "20261129194700_Goethe_Oxford_02_STUDY.tsv",
+      "path": "20261129202700_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
       "bytes": 772374,
-      "sha256": "da9eef22920c61e730324ffa92703c3d6101038869fa60d7ac4d1e26ab21a40b"
+      "sha256": "f0ec2cbaac549a6c9f0bbc30330ef3a0a28513372f018fef43e27979db76d694"
     },
     {
       "order": 3,
-      "path": "20261129194700_Goethe_Oxford_03_VIEW.html",
+      "path": "20261129202700_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
       "bytes": 1511668,
-      "sha256": "af73bf4f4ff56aa18b38f67d1ebedce09af26f5fb78c50be13a18aa339f73931"
+      "sha256": "937e0af3ac2861e27b41a4e3fffa9465be49be1b99af2a0b0efbb478e359595b"
     },
     {
       "order": 4,
-      "path": "20261129194700_Goethe_Oxford_04_STATUS.tsv",
+      "path": "20261129202700_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
       "bytes": 218237,
-      "sha256": "bb2e534ff73677e241a301d58296c14203ff758152079c05c9395a60c4802cdf"
+      "sha256": "b837851418720ee07ff0ce9facfa7501e86743dd9cc88374bc5d981315fc2c23"
     },
     {
       "order": 5,
-      "path": "20261129194700_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "path": "20261129202700_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
       "bytes": 4237164,
-      "sha256": "e543aedcc1fb7cbd39eda93320dce39108b655c18ba4c0df299111aed47baeee"
+      "sha256": "d88e348630a2be2fd833519219bce1668a49ad841ad5be1a6173494b3356af16"
     },
     {
       "order": 6,
-      "path": "20261129194700_Goethe_Oxford_06_QA_REPORT.json",
+      "path": "20261129202700_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 16104,
-      "sha256": "cbf3dffff662ae169912c4699c9a4e538f223d19fa7bd9f4c691ad9e6f86dc08"
+      "bytes": 16909,
+      "sha256": "96af23b92efa423efc9234862b6dc730f8635264f704fc49f260829bb069b529"
     },
     {
       "order": 7,
-      "path": "20261129194700_Goethe_Oxford_07_MANIFEST.json",
+      "path": "20261129202700_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
     },
     {
       "order": 8,
-      "path": "20261129194700_Goethe_Oxford_STAGE2_MERGES.tsv",
-      "role": "stage2_mergelog",
-      "bytes": 56212,
-      "sha256": "2aa5353d7cab1a8bf51f4df175f2c15951e265d512ae64a2623992b06603497f"
+      "path": "20261129202700_Goethe_Oxford_STAGE3_RERANK_LOG.tsv",
+      "role": "stage3_rerank_log",
+      "bytes": 281270,
+      "sha256": "ee772dd02700094e949d6382548313b6e385d7b32bc5e37b0738907ae5eccdf3"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -158,6 +158,7 @@
     "20261113211232: view-only release, original data and incomplete semantic QA unchanged.",
     "20261114004024: IPA is machine-generated approximated pronunciation (eSpeak), not checked against Wiktionary. Semantic audit unchanged.",
     "20261129183609: Stage 1 fixes applied (44 rows); audit/ and sources/ snapshots from 20261114004024 not included because they were not attached to this run.",
-    "20261129194700: Stage 2 deduplication merged 147 rows (9,277 -> 9130); audit/ and sources/ snapshots from 20261114004024 not attached in this session."
+    "20261129194700: Stage 2 deduplication merged 147 rows (9,277 -> 9130); audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
+    "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session."
   ]
 }

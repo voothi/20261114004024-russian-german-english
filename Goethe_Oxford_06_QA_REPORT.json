@@ -1,10 +1,10 @@
 {
-  "zid": "20261129194700",
-  "parent_working_release": "20261129183609",
+  "zid": "20261129202700",
+  "parent_working_release": "20261129194700",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STAGE2_DEDUPLICATION_WITH_FULL_TRACE",
-  "stage": "REMEDIATION_STAGE_2_COMPLETE_STAGE_3_5_OPEN",
-  "study_rows_before": 9277,
+  "kind": "STAGE3_FREQUENCY_RERANK_AND_TOP1000_REGISTER_ALIGNMENT",
+  "stage": "REMEDIATION_STAGE_3_COMPLETE_STAGE_4_5_OPEN",
+  "study_rows_before": 9130,
   "study_rows_after": 9130,
   "added_editorially_reviewed_study_rows": 0,
   "rejected_candidate_pairs_nonlist": 0,
@@ -145,7 +145,8 @@
     "[20261113211232] Only offline learning VIEW redesigned; no lexical or verification edits, full semantic QA remains open.",
     "20261114004024: IPA is approximate output of offline eSpeak G2P (de, en-gb); not source-dictionary verified; no changes to lexical data, statuses, or full semantic QA.",
     "[20261129183609] Stage 1 applied 44 targeted semantic/grammar/orthography fixes; 3 unresolved source-mapping cases moved to REVIEW (#314, #8971, #9238). Stages 2-5 (deduplication, re-ranking, POS/format cleanup, HTML IPA & speak() sanitization) remain open. Audit/source snapshots from 20261114004024 were not attached in this session and must be carried over when assembling full 12-file archive.",
-    "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open."
+    "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
+    "[20261129202700] Stage 3 integrated all 961 Stage C rows into frequency order (with 9 homonym guards and 9 core boosts) and demoted 26 register-skewed entries from Top 1000. Row count (9,130) and texts unchanged; Stages 4-5 (POS/format cleanup, HTML IPA & speak() sanitization) remain open."
   ],
   "checks": {
     "five_study_cols": true,
@@ -168,7 +169,10 @@
     "source_html_byte_identical_to_previous": true,
     "ranks_continuous_1_to_N": true,
     "ipa_arrays_aligned_with_study_rows": true,
-    "no_dangling_alias_of_in_trace": true
+    "no_dangling_alias_of_in_trace": true,
+    "register_order_benchmarks_passed": true,
+    "trace_export_rank_synced_with_study": true,
+    "ipa_arrays_reordered_with_study_rows": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -217,5 +221,16 @@
     "IN_LEARNING_EXPORT": 9130,
     "MERGED_PUBLIC_DUPLICATE": 229,
     "PRESERVED_ARCHIVE_ONLY": 6
-  }
+  },
+  "stage3_repositioned_rows_logged": 987,
+  "stage3_action_breakdown": {
+    "PROMOTE_BY_SRC_RANK": 943,
+    "DEMOTE_REGISTER": 26,
+    "PROMOTE_CORE": 9,
+    "PROMOTE_GUARDED": 9
+  },
+  "stage3_stagec_in_top1000": 82,
+  "stage3_stagec_in_top3000": 273,
+  "stage3_stagec_remaining_after_8169": 131,
+  "stage3_register_benchmarks_passed": true
 }
