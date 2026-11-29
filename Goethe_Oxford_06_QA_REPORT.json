@@ -1,9 +1,9 @@
 {
-  "zid": "20261129204100",
-  "parent_working_release": "20261129203300",
+  "zid": "20261129210500",
+  "parent_working_release": "20261129204100",
   "parent_semantic_lexical_release": "20261111183718",
-  "kind": "STAGE5_FINAL_HTML_SPEAK_SANITIZATION_AND_IPA_CLEANUP",
-  "stage": "REMEDIATION_ALL_5_STAGES_COMPLETE",
+  "kind": "REVIEW_CLOSED_AND_ERGONOMIC_UI_RELEASE",
+  "stage": "REMEDIATION_COMPLETE_REVIEW_ZERO",
   "study_rows_before": 9129,
   "study_rows_after": 9129,
   "added_editorially_reviewed_study_rows": 0,
@@ -12,9 +12,9 @@
   "historical_source_ids_preserved": 8349,
   "source_trace_rows_after": 9365,
   "status_counts": {
-    "AI_OK": 9118,
+    "AI_OK": 9121,
     "WIKTIONARY_VERIFIED": 8,
-    "REVIEW": 3
+    "REVIEW": 0
   },
   "original_source_rows": 10009,
   "source_rows_by_group": {
@@ -148,7 +148,8 @@
     "[20261129194700] Stage 2 merged 147 unambiguous semantic duplicates (9,277 -> 9130 rows) while preserving genuine polysemy, distinct POS, all 8 WIKTIONARY_VERIFIED rows, and all 9,365 SOURCE_TRACE IDs. Stages 3-5 (frequency re-ranking & top-1000 register review, POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
     "[20261129202700] Stage 3 integrated all 961 Stage C rows into frequency order (with 9 homonym guards and 9 core boosts) and demoted 26 register-skewed entries from Top 1000. Row count (9,130) and texts unchanged; Stages 4-5 (POS/format cleanup, HTML IPA & speak() sanitization) remain open.",
     "[20261129203300] Stage 4 normalized 112 POS labels to 22 canonical labels (275 rows), removed all 23 Cyrillic parentheticals in DE, cleaned 9 inflectional trailing-hyphen stems, and unified UK Oxford spelling in EN (merging 1 resulting behavior/behaviour duplicate; 9,130 -> 9129 rows). Stage 5 (HTML speak() sanitization & IPA cleanup) remains open.",
-    "[20261129204100] Stage 5 (final stage of 5-stage remediation) added cleanSpeakText() sanitization to speak() in 03_VIEW.html (167 DE + 152 EN entries), removed all 39 eSpeak (en)/(de) tags, synced 31 stale IPA entries from Stages 1-4, stripped grammar metalanguage from 10 IPA entries, and corrected 61 mangled loanword/anglicism IPA_DE entries. Remaining IPA is still approximate eSpeak output, not triple-Wiktionary verified."
+    "[20261129204100] Stage 5 (final stage of 5-stage remediation) added cleanSpeakText() sanitization to speak() in 03_VIEW.html (167 DE + 152 EN entries), removed all 39 eSpeak (en)/(de) tags, synced 31 stale IPA entries from Stages 1-4, stripped grammar metalanguage from 10 IPA entries, and corrected 61 mangled loanword/anglicism IPA_DE entries. Remaining IPA is still approximate eSpeak output, not triple-Wiktionary verified.",
+    "[20261129210500] Closed all 3 remaining REVIEW rows (#340, #1204, #3854 -> AI_OK; REVIEW=0) and upgraded 03_VIEW.html layout/typography/dark-mode ergonomics."
   ],
   "checks": {
     "five_study_cols": true,
@@ -181,7 +182,10 @@
     "zero_espeak_lang_tags_in_ipa": true,
     "all_ipa_non_empty": true,
     "speak_sanitization_installed": true,
-    "all_5_remediation_stages_complete": true
+    "all_5_remediation_stages_complete": true,
+    "review_queue_zero": true,
+    "dark_mode_table_header_styled": true,
+    "fixed_card_geometry_zero_jump": true
   },
   "new_source_records": {
     "editorially_selected": 0,
@@ -248,7 +252,7 @@
     "noun": 4405,
     "verb": 1984,
     "adjective": 1483,
-    "adverb": 530,
+    "adverb": 529,
     "verb phrase": 170,
     "proper noun": 103,
     "preposition": 81,
@@ -258,7 +262,7 @@
     "determiner": 42,
     "numeral": 39,
     "interjection": 34,
-    "adverbial phrase": 28,
+    "adverbial phrase": 29,
     "prepositional phrase": 17,
     "modal verb": 13,
     "adjective phrase": 11,
@@ -288,5 +292,13 @@
   },
   "stage5_speak_sanitized_de_rows": 167,
   "stage5_speak_sanitized_en_rows": 152,
-  "stage5_espeak_lang_tags_remaining": 0
+  "stage5_espeak_lang_tags_remaining": 0,
+  "stage6_review_closed_count": 3,
+  "stage6_ui_enhancements": [
+    "Compact header + inline progress bar (~504px total desktop card view height for 14-inch laptops at 100% zoom)",
+    "Fixed card height (card-content 146px + card-stage 122px + actions 66px) and locked 3-slot button grid (zero vertical/horizontal jump on flip)",
+    "Refined lighter typography (400-500 weights instead of heavy 680-760 bold)",
+    "Dark-mode-safe matte sticky table header (--thBg: #1a2520) replacing bright #edf3ee",
+    "Dedicated fixed-width list action column + flush-right speaker rails for stationary-cursor wheel scrolling"
+  ]
 }

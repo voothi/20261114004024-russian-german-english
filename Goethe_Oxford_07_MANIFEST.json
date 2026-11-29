@@ -1,9 +1,9 @@
 {
-  "zid": "20261129204100",
-  "release_type": "STAGE5_FINAL_HTML_SPEAK_SANITIZATION_AND_IPA_CLEANUP",
-  "parent_release": "20261129203300",
-  "change_summary": "Этап 5 (финал 5-этапной доработки): добавлена санитизация озвучки cleanSpeakText() в 03_VIEW.html (167 DE + 152 EN); обновлено 141 IPA-записей (удалены все 39 тегов eSpeak (en)/(de), синхронизированы 31 строка после правок Этапов 1–4, убран грамматический метаязык в 10 строках, исправлены 61 заимствование/англицизм в IPA_DE). Состав словаря (9 129 строк) неизменен.",
-  "current_stage": "REMEDIATION_ALL_5_STAGES_COMPLETE",
+  "zid": "20261129210500",
+  "release_type": "REVIEW_CLOSED_AND_ERGONOMIC_UI_RELEASE",
+  "parent_release": "20261129204100",
+  "change_summary": "Закрыты все 3 оставшиеся записи REVIEW → AI_OK (REVIEW = 0); выполнен эргономический редизайн 03_VIEW.html: компактная посадка на 14\" ноутбуке при 100% масштабе, фиксированная непрыгающая карточка и кнопки на одном уровне, изящная лёгкая типографика, тёмный матовый заголовок таблицы и вертикальные рельсы кнопок в списке.",
+  "current_stage": "REMEDIATION_COMPLETE_REVIEW_ZERO",
   "historical_8349_source_ids_preserved": true,
   "parent_semantic_archive": "/Goethe Oxford 5000/Release/20261111183718/20261111183718_Goethe_Oxford_HYBRID_RELEASE.zip",
   "original_source_snapshots": [
@@ -63,9 +63,9 @@
       "OXFORD": 43
     },
     "statuses": {
-      "AI_OK": 9118,
+      "AI_OK": 9121,
       "WIKTIONARY_VERIFIED": 8,
-      "REVIEW": 3
+      "REVIEW": 0
     },
     "original_source_rows": 10009,
     "not_headword_pos_match": {
@@ -80,59 +80,59 @@
   "ordered_members": [
     {
       "order": 1,
-      "path": "20261129204100_Goethe_Oxford_01_INTENT.md",
+      "path": "20261129210500_Goethe_Oxford_01_INTENT.md",
       "role": "normative_intent",
-      "bytes": 107802,
-      "sha256": "e3f4506e445b5e4bba1c60a377f1d11098576527d65b62c532be338a03e66a0a"
+      "bytes": 111210,
+      "sha256": "e7b0f33a50d9dc332f397f8b05b38d11c670cfb847f2130e4f623b3557c84782"
     },
     {
       "order": 2,
-      "path": "20261129204100_Goethe_Oxford_02_STUDY.tsv",
+      "path": "20261129210500_Goethe_Oxford_02_STUDY.tsv",
       "role": "canonical_study",
-      "bytes": 769786,
-      "sha256": "ab8d7d92c5b519762e4653cf53dadd693ff2b04d171f1c50aab2890416d38490"
+      "bytes": 769785,
+      "sha256": "863856df0eff81ddbae47e4e5597cea8c805f0e7901d08314fefd7d07da170f0"
     },
     {
       "order": 3,
-      "path": "20261129204100_Goethe_Oxford_03_VIEW.html",
+      "path": "20261129210500_Goethe_Oxford_03_VIEW.html",
       "role": "offline_view",
-      "bytes": 1509336,
-      "sha256": "6a77e7e86efd3c6fde75deba0b078fa5d6fe8e2e7f230117060a117520ede200"
+      "bytes": 1509864,
+      "sha256": "a6c43073c4b1f22803fdf56be5e65123db973b6110461fa63b8189b6c2777f58"
     },
     {
       "order": 4,
-      "path": "20261129204100_Goethe_Oxford_04_STATUS.tsv",
+      "path": "20261129210500_Goethe_Oxford_04_STATUS.tsv",
       "role": "current_status",
-      "bytes": 218134,
-      "sha256": "2d3c5852a237fee2a01930be51ffd248570f6351dddc782ccdbc699b6861798c"
+      "bytes": 218242,
+      "sha256": "5ece3c719dd792d739aa3f222e205048f136a40cd3eb7b77836a5ae718763906"
     },
     {
       "order": 5,
-      "path": "20261129204100_Goethe_Oxford_05_SOURCE_TRACE.tsv",
+      "path": "20261129210500_Goethe_Oxford_05_SOURCE_TRACE.tsv",
       "role": "source_trace",
-      "bytes": 4236695,
-      "sha256": "381c39bcc3bca3a56bc627787bce9242cecab5bc084ae7776ae0227ffbcd626f"
+      "bytes": 4236953,
+      "sha256": "f1574046654f2209a77c9db2e81cca3a83885dfdca338675002a743e6823c5ce"
     },
     {
       "order": 6,
-      "path": "20261129204100_Goethe_Oxford_06_QA_REPORT.json",
+      "path": "20261129210500_Goethe_Oxford_06_QA_REPORT.json",
       "role": "qa_report",
-      "bytes": 19176,
-      "sha256": "003920fb8a9e7e36c44599761fa472d6bf67807bd1038f976f0141a825ac58e6"
+      "bytes": 20066,
+      "sha256": "a30379a51056f20b171a8af1f8d458dc69b0e1faa758d0b827dffb2bf794df9d"
     },
     {
       "order": 7,
-      "path": "20261129204100_Goethe_Oxford_07_MANIFEST.json",
+      "path": "20261129210500_Goethe_Oxford_07_MANIFEST.json",
       "role": "manifest",
       "bytes": null,
       "sha256": null
     },
     {
       "order": 8,
-      "path": "20261129204100_Goethe_Oxford_STAGE5_HTML_IPA_LOG.tsv",
-      "role": "stage5_html_ipa_log",
-      "bytes": 24582,
-      "sha256": "6f23433e63973b58b8284343b79d1e3c40b48948fc4649566f054766e77bf7bf"
+      "path": "20261129210500_Goethe_Oxford_REVIEW_RESOLUTIONS_3.tsv",
+      "role": "review_resolutions_log",
+      "bytes": 1800,
+      "sha256": "4e48bc8ff6e9d3bd0c51d93b2ff092322fd3e3601b01446202b5495f79c5dbdf"
     }
   ],
   "storage_policy": "One ZIP in a version-specific Library folder; no duplicate root copies.",
@@ -161,6 +161,7 @@
     "20261129194700: Stage 2 deduplication merged 147 rows (9,277 -> 9130); audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
     "20261129202700: Stage 3 re-ranking completed (987 explicitly repositioned entries); row count unchanged (9,130); audit/ and sources/ from 20261114004024 not attached in this session.",
     "20261129203300: Stage 4 POS/format/UK-spelling normalization completed (317 field updates, 1 merged duplicate -> 9129 rows); Stage 5 (HTML IPA & speak()) open.",
-    "20261129204100: Stage 5 completed (HTML speak() sanitization + 141 IPA fixes). All 5 remediation stages complete; audit/ and sources/ snapshots from 20261114004024 not attached in this session."
+    "20261129204100: Stage 5 completed (HTML speak() sanitization + 141 IPA fixes). All 5 remediation stages complete; audit/ and sources/ snapshots from 20261114004024 not attached in this session.",
+    "20261129210500: All 3 REVIEW rows closed (AI_OK=9121, WIKTIONARY_VERIFIED=8, REVIEW=0) and 03_VIEW.html redesigned for 14-inch screens & dark mode."
   ]
 }
